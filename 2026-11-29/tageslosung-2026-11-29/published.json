@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-11-29T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott."
+    ],
+    "id": "8f04014d-ee08-473d-add1-b9855e67eaac",
+    "attemptCount": 1,
+    "remoteId": "18118963274127863",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:18.066Z",
+    "updatedAt": "2026-11-29T06:00:44.158Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-11-29T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott."
+    ],
+    "id": "3d97668a-990d-437b-9fce-8bff0de2d433",
+    "attemptCount": 1,
+    "remoteId": "117698202533198608",
+    "remoteUrl": "https://kirche.social/@christoph/117698202533198608",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:18.081Z",
+    "updatedAt": "2026-11-29T06:00:45.631Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
