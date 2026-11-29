@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-11-29T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)"
+    ],
+    "id": "05331f5f-a87d-4c98-8c0e-570da06acd1f",
+    "attemptCount": 1,
+    "remoteId": "18085062377362537",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:27.783Z",
+    "updatedAt": "2026-11-29T11:00:43.566Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-11-29T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)"
+    ],
+    "id": "88ce3e7c-a586-440e-86c6-cff1528848c0",
+    "attemptCount": 1,
+    "remoteId": "117699382144159710",
+    "remoteUrl": "https://kirche.social/@christoph/117699382144159710",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:27.840Z",
+    "updatedAt": "2026-11-29T11:00:44.956Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
