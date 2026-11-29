@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-11-29T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)"
+    ],
+    "id": "449bf138-7282-460a-a5d9-deb1614c3c55",
+    "attemptCount": 1,
+    "remoteId": "17882877261651654",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:27.902Z",
+    "updatedAt": "2026-11-29T11:00:59.101Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-11-29T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf wegen seiner Behinderung benachteiligt werden. (Grundgesetz, Artikel 3 Absatz 3)"
+    ],
+    "id": "83cc1f31-d7ae-44d8-a4d6-6f53172eb59f",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3h2urli4l2f",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3h2urli4l2f",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:27.962Z",
+    "updatedAt": "2026-11-29T11:01:02.177Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
