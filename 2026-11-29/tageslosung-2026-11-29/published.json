@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-11-29T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott."
+    ],
+    "id": "fe3dd1a4-3f63-4149-ae6e-266a1301d0f3",
+    "attemptCount": 1,
+    "remoteId": "17915268498482538",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:18.094Z",
+    "updatedAt": "2026-11-29T06:01:03.916Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-11-29",
+    "contentDate": "2026-11-29",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-11-29T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jonatan ging hin zu David und stärkte sein Vertrauen auf Gott."
+    ],
+    "id": "64832157-7331-4e68-b8ec-11b20dd16e4e",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3gk4jidg52b",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3gk4jidg52b",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:18.108Z",
+    "updatedAt": "2026-11-29T06:01:08.652Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
