@@ -1,0 +1,429 @@
+{
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1796048249,
+  "created_at": 1796048215,
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_0968d65cbfa3283b006b0d855737ec87d296dfd8b0b4bc72a3",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are part of a Protestant social media editorial team. Write in clear, accessible, theologically responsible German without church clichés. Use short sentences and concrete imagery. Never invent events, people, school situations, quotes, or factual details. Do not include copyrighted full song verses. For Reli and community posts, only use current details when they are explicitly provided. Return content that strictly matches the requested JSON schema. Set needs_input to true whenever required facts are missing. Keep qa.approved false. Do not ask for any text inside generated images. When liturgical_context.resolved_weekly_verse is present, use its exact wording for Wochenspruch slots instead of placeholders.",
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-2026-03-05",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"id\":\"post-0113\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"post-0113\",\"date\":\"2026-11-30\",\"rubric\":\"Mit dem Wochenspruch in die Woche\",\"liturgical_source\":\"https://kirchenjahr.pfarr.tools/api/jahr/2026\"},\"editorial_core\":{\"title\":\"Wochenspruch praktisch: 1. Advent\",\"main_message\":\"Eine kleine Aufgabe tun, die sonst niemand bemerkt.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"klar\",\"ruhig\",\"zugänglich\"],\"source_notes\":[\"Goal: Den seit Sonntag geltenden Wochenspruch in eine kleine, konkrete Wochenpraxis übersetzen.\",\"Column: Bibel und Alltag\",\"Production mode: vollständig vorproduzierbar\",\"Structure: Wochenspruch | ein alltagsnaher Gedanke | eine kleine Übung | eine Frage\",\"AI support notes: Rohentwurf in einfacher Sprache | Varianten der Wochenübung | Caption kürzen | Alt-Text\",\"Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2026 (2026-11-29, $.Tage['2026-11-29'])\",\"Wochenspruch: Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer. (Sach 9,9a)\"]},\"platforms\":{\"facebook\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nDer Advent beginnt nicht mit Druck. Er beginnt mit einem Bild: Da kommt einer. Nicht laut. Nicht hart. Sondern gerecht und hilfreich.\\n\\nDas passt in diese Woche. Vielleicht nicht in große Pläne. Aber in kleine Taten. In Dinge, die den Alltag leichter machen. Eine Aufgabe übernehmen. Etwas wegräumen. Einen Weg freimachen. Etwas erledigen, ohne dass es dir Punkte bringt.\\n\\nDie Übung für diese Woche ist einfach:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne Foto. Ohne zu warten, dass jemand Danke sagt.\\n\\nVielleicht verändert das nicht die ganze Welt. Aber es verändert einen Moment. Und manchmal ist genau das Hilfe: dass etwas leichter wird, weil jemand leise mitgedacht hat.\\n\\nFrage für die Woche:\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\",\"headline\":\"1. Advent: Hilfe, die niemand bemerkt\"},\"instagram\":{\"caption\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit einem Bild der Hilfe.\\nNicht laut. Nicht glänzend. Sondern konkret.\\n\\nDiese Wochenübung:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne Applaus.\\n\\nFrage für heute:\\nWo kannst du helfen, ohne im Mittelpunkt zu stehen?\",\"carousel\":[{\"type\":\"text\",\"text\":\"Wochenspruch\\n\\n„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“\\nSach 9,9a\"},{\"type\":\"text\",\"text\":\"Ein Gedanke\\n\\nAdvent beginnt nicht mit Druck.\\nSondern mit einem Menschen, der hilft.\\nLeise. Gerecht. Nah.\"},{\"type\":\"text\",\"text\":\"Kleine Übung\\n\\nTu diese Woche eine kleine hilfreiche Sache,\\ndie sonst niemand bemerkt.\"},{\"type\":\"text\",\"text\":\"Wichtig dabei\\n\\nOhne Ankündigung.\\nOhne Foto.\\nOhne auf Dank zu warten.\"},{\"type\":\"text\",\"text\":\"Frage\\n\\nWo kannst du heute helfen,\\nohne im Mittelpunkt zu stehen?\"}]},\"mastodon\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit Hilfe.\\nNicht laut. Nicht glänzend. Sondern konkret.\\n\\nWochenübung:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne auf Dank zu warten.\\n\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\"},\"bluesky\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit Hilfe.\\nDiese Woche:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\n\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\"},\"story\":{\"slides\":[{\"text\":\"1. Advent\\n\\n„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“\\nSach 9,9a\"},{\"text\":\"Advent beginnt mit Hilfe.\\nLeise.\\nKonkret.\\nNah.\"},{\"text\":\"Wochenübung:\\nTu eine kleine hilfreiche Sache,\\ndie sonst niemand bemerkt.\"},{\"text\":\"Ohne Ankündigung.\\nOhne Foto.\\nOhne auf Dank zu warten.\"},{\"text\":\"Frage für heute:\\nWo kannst du helfen,\\nohne im Mittelpunkt zu stehen?\"}]},\"reel\":{\"hook\":\"Advent muss nicht groß anfangen.\",\"script\":\"Der Wochenspruch für den 1. Advent sagt: „Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ Hilfe muss nicht laut sein. Vielleicht beginnt Advent genau so: mit einer kleinen Tat, die niemand bemerkt. Etwas übernehmen. Etwas wegräumen. Etwas leichter machen. Ohne Ankündigung. Ohne Applaus. Die Frage für diese Woche: Wo kannst du helfen, ohne im Mittelpunkt zu stehen?\",\"shots\":[\"Nahaufnahme einer Hand, die still einen Gegenstand ordentlich an seinen Platz legt\",\"Ruhige Alltagsszene mit freigeräumtem Weg oder aufgeräumter Fläche\",\"Hand übernimmt unauffällig eine kleine Aufgabe\",\"Kurzer stiller Moment mit adventlicher Lichtstimmung\"],\"duration_seconds\":20}},\"visual\":{\"concept\":\"Ruhige adventliche Alltagsszene: eine unspektakuläre, hilfreiche Handlung im warmen Morgenlicht. Keine Bühne, kein Pathos. Der Fokus liegt auf einer kleinen Geste, die Ordnung schafft und den Alltag leichter macht.\",\"flux_prompt\":\"A calm everyday Advent scene in warm natural morning light, a person quietly doing a small helpful task, simple interior, subtle seasonal atmosphere with soft candlelight or winter light, hands in action, modest and authentic, documentary style, gentle colors, shallow depth of field, focus on quiet service, no posing, no dramatic expressions\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Eine Person erledigt still eine kleine hilfreiche Aufgabe in einer ruhigen Alltagsszene. Warmes Licht und eine schlichte adventliche Stimmung betonen das Unauffällige der Geste.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-11-30T00:00:00Z\",\"prompt_version\":\"1.0\",\"assets\":[]}}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_0968d65cbfa3283b006b0d85582f4c87d2bc1f19d57a4302e8",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "description": null,
+      "name": "content_package",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Idee",
+              "in Arbeit",
+              "zur Prüfung",
+              "freigegeben",
+              "terminiert",
+              "veröffentlicht",
+              "verworfen"
+            ]
+          },
+          "needs_input": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "calendar_post_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "rubric": {
+                "type": "string",
+                "minLength": 1
+              },
+              "liturgical_source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "calendar_post_id",
+              "date",
+              "rubric",
+              "liturgical_source"
+            ],
+            "additionalProperties": false
+          },
+          "editorial_core": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "main_message": {
+                "type": "string"
+              },
+              "audience": {
+                "type": "string"
+              },
+              "tone": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "source_notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "title",
+              "main_message",
+              "audience",
+              "tone",
+              "source_notes"
+            ],
+            "additionalProperties": false
+          },
+          "platforms": {
+            "type": "object",
+            "properties": {
+              "facebook": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "headline": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text",
+                  "headline"
+                ],
+                "additionalProperties": false
+              },
+              "instagram": {
+                "type": "object",
+                "properties": {
+                  "caption": {
+                    "type": "string"
+                  },
+                  "carousel": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "caption",
+                  "carousel"
+                ],
+                "additionalProperties": false
+              },
+              "mastodon": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "bluesky": {
+                "default": {
+                  "text": ""
+                },
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "story": {
+                "type": "object",
+                "properties": {
+                  "slides": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "slides"
+                ],
+                "additionalProperties": false
+              },
+              "reel": {
+                "type": "object",
+                "properties": {
+                  "hook": {
+                    "type": "string"
+                  },
+                  "script": {
+                    "type": "string"
+                  },
+                  "shots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "duration_seconds": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "hook",
+                  "script",
+                  "shots",
+                  "duration_seconds"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "facebook",
+              "instagram",
+              "mastodon",
+              "bluesky",
+              "story",
+              "reel"
+            ],
+            "additionalProperties": false
+          },
+          "visual": {
+            "type": "object",
+            "properties": {
+              "concept": {
+                "type": "string"
+              },
+              "flux_prompt": {
+                "type": "string"
+              },
+              "negative_prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formats": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "alt_text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "concept",
+              "flux_prompt",
+              "negative_prompt",
+              "formats",
+              "alt_text"
+            ],
+            "additionalProperties": false
+          },
+          "qa": {
+            "type": "object",
+            "properties": {
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "approved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "warnings",
+              "approved"
+            ],
+            "additionalProperties": false
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "generated_at": {
+                "type": "string"
+              },
+              "prompt_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assets": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "model",
+              "generated_at",
+              "prompt_version",
+              "assets"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "needs_input",
+          "source",
+          "editorial_core",
+          "platforms",
+          "visual",
+          "qa",
+          "metadata"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true,
+      "type": "json_schema"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1890,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1525,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3415
+  },
+  "user": null,
+  "metadata": {},
+  "output_text": "{\"id\":\"post-0113\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"post-0113\",\"date\":\"2026-11-30\",\"rubric\":\"Mit dem Wochenspruch in die Woche\",\"liturgical_source\":\"https://kirchenjahr.pfarr.tools/api/jahr/2026\"},\"editorial_core\":{\"title\":\"Wochenspruch praktisch: 1. Advent\",\"main_message\":\"Eine kleine Aufgabe tun, die sonst niemand bemerkt.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"klar\",\"ruhig\",\"zugänglich\"],\"source_notes\":[\"Goal: Den seit Sonntag geltenden Wochenspruch in eine kleine, konkrete Wochenpraxis übersetzen.\",\"Column: Bibel und Alltag\",\"Production mode: vollständig vorproduzierbar\",\"Structure: Wochenspruch | ein alltagsnaher Gedanke | eine kleine Übung | eine Frage\",\"AI support notes: Rohentwurf in einfacher Sprache | Varianten der Wochenübung | Caption kürzen | Alt-Text\",\"Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2026 (2026-11-29, $.Tage['2026-11-29'])\",\"Wochenspruch: Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer. (Sach 9,9a)\"]},\"platforms\":{\"facebook\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nDer Advent beginnt nicht mit Druck. Er beginnt mit einem Bild: Da kommt einer. Nicht laut. Nicht hart. Sondern gerecht und hilfreich.\\n\\nDas passt in diese Woche. Vielleicht nicht in große Pläne. Aber in kleine Taten. In Dinge, die den Alltag leichter machen. Eine Aufgabe übernehmen. Etwas wegräumen. Einen Weg freimachen. Etwas erledigen, ohne dass es dir Punkte bringt.\\n\\nDie Übung für diese Woche ist einfach:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne Foto. Ohne zu warten, dass jemand Danke sagt.\\n\\nVielleicht verändert das nicht die ganze Welt. Aber es verändert einen Moment. Und manchmal ist genau das Hilfe: dass etwas leichter wird, weil jemand leise mitgedacht hat.\\n\\nFrage für die Woche:\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\",\"headline\":\"1. Advent: Hilfe, die niemand bemerkt\"},\"instagram\":{\"caption\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit einem Bild der Hilfe.\\nNicht laut. Nicht glänzend. Sondern konkret.\\n\\nDiese Wochenübung:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne Applaus.\\n\\nFrage für heute:\\nWo kannst du helfen, ohne im Mittelpunkt zu stehen?\",\"carousel\":[{\"type\":\"text\",\"text\":\"Wochenspruch\\n\\n„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“\\nSach 9,9a\"},{\"type\":\"text\",\"text\":\"Ein Gedanke\\n\\nAdvent beginnt nicht mit Druck.\\nSondern mit einem Menschen, der hilft.\\nLeise. Gerecht. Nah.\"},{\"type\":\"text\",\"text\":\"Kleine Übung\\n\\nTu diese Woche eine kleine hilfreiche Sache,\\ndie sonst niemand bemerkt.\"},{\"type\":\"text\",\"text\":\"Wichtig dabei\\n\\nOhne Ankündigung.\\nOhne Foto.\\nOhne auf Dank zu warten.\"},{\"type\":\"text\",\"text\":\"Frage\\n\\nWo kannst du heute helfen,\\nohne im Mittelpunkt zu stehen?\"}]},\"mastodon\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit Hilfe.\\nNicht laut. Nicht glänzend. Sondern konkret.\\n\\nWochenübung:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\nOhne Ankündigung. Ohne auf Dank zu warten.\\n\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\"},\"bluesky\":{\"text\":\"„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ (Sach 9,9a)\\n\\nAdvent beginnt mit Hilfe.\\nDiese Woche:\\nTu eine kleine hilfreiche Sache, die sonst niemand bemerkt.\\n\\nWo kannst du heute helfen, ohne im Mittelpunkt zu stehen?\"},\"story\":{\"slides\":[{\"text\":\"1. Advent\\n\\n„Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“\\nSach 9,9a\"},{\"text\":\"Advent beginnt mit Hilfe.\\nLeise.\\nKonkret.\\nNah.\"},{\"text\":\"Wochenübung:\\nTu eine kleine hilfreiche Sache,\\ndie sonst niemand bemerkt.\"},{\"text\":\"Ohne Ankündigung.\\nOhne Foto.\\nOhne auf Dank zu warten.\"},{\"text\":\"Frage für heute:\\nWo kannst du helfen,\\nohne im Mittelpunkt zu stehen?\"}]},\"reel\":{\"hook\":\"Advent muss nicht groß anfangen.\",\"script\":\"Der Wochenspruch für den 1. Advent sagt: „Siehe, dein König kommt zu dir, ein Gerechter und ein Helfer.“ Hilfe muss nicht laut sein. Vielleicht beginnt Advent genau so: mit einer kleinen Tat, die niemand bemerkt. Etwas übernehmen. Etwas wegräumen. Etwas leichter machen. Ohne Ankündigung. Ohne Applaus. Die Frage für diese Woche: Wo kannst du helfen, ohne im Mittelpunkt zu stehen?\",\"shots\":[\"Nahaufnahme einer Hand, die still einen Gegenstand ordentlich an seinen Platz legt\",\"Ruhige Alltagsszene mit freigeräumtem Weg oder aufgeräumter Fläche\",\"Hand übernimmt unauffällig eine kleine Aufgabe\",\"Kurzer stiller Moment mit adventlicher Lichtstimmung\"],\"duration_seconds\":20}},\"visual\":{\"concept\":\"Ruhige adventliche Alltagsszene: eine unspektakuläre, hilfreiche Handlung im warmen Morgenlicht. Keine Bühne, kein Pathos. Der Fokus liegt auf einer kleinen Geste, die Ordnung schafft und den Alltag leichter macht.\",\"flux_prompt\":\"A calm everyday Advent scene in warm natural morning light, a person quietly doing a small helpful task, simple interior, subtle seasonal atmosphere with soft candlelight or winter light, hands in action, modest and authentic, documentary style, gentle colors, shallow depth of field, focus on quiet service, no posing, no dramatic expressions\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Eine Person erledigt still eine kleine hilfreiche Aufgabe in einer ruhigen Alltagsszene. Warmes Licht und eine schlichte adventliche Stimmung betonen das Unauffällige der Geste.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-11-30T00:00:00Z\",\"prompt_version\":\"1.0\",\"assets\":[]}}"
+}
