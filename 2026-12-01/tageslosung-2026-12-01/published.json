@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-01T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«"
+    ],
+    "id": "cf69bd76-825f-409b-b9e9-678c254129f5",
+    "attemptCount": 1,
+    "remoteId": "18038361617919246",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:22.738Z",
+    "updatedAt": "2026-12-01T06:00:43.405Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-01T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«"
+    ],
+    "id": "1c693e5b-e6d6-4493-8a26-38c1d3d75482",
+    "attemptCount": 1,
+    "remoteId": "117709527113755755",
+    "remoteUrl": "https://kirche.social/@christoph/117709527113755755",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:22.770Z",
+    "updatedAt": "2026-12-01T06:00:44.945Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
