@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-01T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)"
+    ],
+    "id": "bc5d3204-efbf-44b0-81fa-63bd04f6eaa5",
+    "attemptCount": 1,
+    "remoteId": "18077932109777737",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:34.516Z",
+    "updatedAt": "2026-12-01T11:01:00.116Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-01T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)"
+    ],
+    "id": "67a0f543-c9eb-439b-9b8b-4dd11edcbee4",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3m3spoq5o26",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3m3spoq5o26",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:34.586Z",
+    "updatedAt": "2026-12-01T11:01:05.657Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
