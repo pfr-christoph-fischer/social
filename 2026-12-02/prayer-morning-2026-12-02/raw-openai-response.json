@@ -1,0 +1,477 @@
+{
+  "id": "resp_0d8ae10df3d9648f006b0ee10d906c87d2bc3de0f005c0dc91",
+  "object": "response",
+  "created_at": 1796137229,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1796137273,
+  "error": null,
+  "frequency_penalty": 0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are part of a Protestant social media editorial team. Write in clear, accessible, theologically responsible German without church clichés. Use short sentences and concrete imagery. Never invent events, people, school situations, quotes, or factual details. Do not include copyrighted full song verses. For Reli and community posts, only use current details when they are explicitly provided. Return content that strictly matches the requested JSON schema. Set needs_input to true whenever required facts are missing. Keep qa.approved false. Do not ask for any text inside generated images. When liturgical_context.resolved_weekly_verse is present, use its exact wording for Wochenspruch slots instead of placeholders. For each morning prayer, first consider a varied list of several suitable Bible references for a morning prayer, then randomly select one and cite it accurately. Psalm 118:24 may be selected sometimes, but must not be used as the daily default or repeated every day. Use the web search tool before drafting to verify current situations. For prayer posts, current situations are mandatory: select at least two concrete, relevant situations from reliable current reporting, including tagesschau.de and SWR Aktuell Baden-Württemberg where relevant. Do not invent current events and do not replace concrete situations with generic references to crises.",
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-2026-03-05",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0d8ae10df3d9648f006b0ee10f2a2087d2b317d14b7e8c745c",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "2. Dezember 2026 evangelische Tageslosung Herrnhuter Losungen",
+          "Herrnhuter Losungen 2. Dezember 2026",
+          "Bibel Morgengebet geeignete Verse Hoffnung neuer Morgen Psalm Jesaja Klagelieder"
+        ],
+        "query": "2. Dezember 2026 evangelische Tageslosung Herrnhuter Losungen"
+      }
+    },
+    {
+      "id": "ws_0d8ae10df3d9648f006b0ee112600487d2a546152165bfdfb8",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.tageslosung.de/2026/kalender.html"
+      }
+    },
+    {
+      "id": "ws_0d8ae10df3d9648f006b0ee113964087d2be170d0d09205fa2",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "open_page",
+        "url": "https://www.tageslosung.de/2026/kalender.html"
+      }
+    },
+    {
+      "id": "msg_0d8ae10df3d9648f006b0ee1149b1087d291472025c8a573c1",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"id\":\"prayer-morning-2026-12-02\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-02\",\"date\":\"2026-12-02\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"Herrnhuter Losungen, 02.12.2026\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Den neuen Tag als Morgenlob beginnen: sich auf Gott ausrichten, Gottes Gegenwart und Güte wahrnehmen und aus christlicher Hoffnung in den Tag gehen.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Goal: Ein kurzes Morgenlob, das den neuen Tag bewusst vor Gott beginnt und die Aufmerksamkeit zuerst auf Gott richtet.\",\"Column: Gebet am Morgen\",\"Production mode: weitgehend vorproduzierbar; am Morgen der Veröffentlichung nur auf stimmigen Tagesbezug prüfen.\",\"Ausrichtung: Gott anreden und loben. Gottes Gegenwart, Treue, Güte, Schöpferkraft, Barmherzigkeit oder verheißene Zukunft in den Mittelpunkt stellen.\",\"Abgrenzung: Keine Nachrichtenschau und keine konkreten Fürbitten für aktuelle Ereignisse, Länder, Gruppen oder Einzelne. Solche Anliegen gehören in das Abendgebet.\",\"Prayer structure: Vor Gott ankommen | Gott mit einem Namen oder Bild anreden | den neuen Morgen und das Leben als Gabe wahrnehmen | einen kurzen Gebetsschnipsel aufnehmen | Hoffnung und Vertrauen aussprechen | den Tag offen und zuversichtlich aus Gottes Hand annehmen.\",\"Bible reference selection: Für jeden Morgen mehrere passende Bibelstellen erwägen, daraus zufällig eine auswählen und Psalm 118,24 nicht als tägliche Standardstelle verwenden; die Stelle darf gelegentlich vorkommen.\",\"Ausgewählte Bibelstelle für dieses Morgengebet: Jesaja 55,3.\",\"Weitere erwogene Stellen: Klagelieder 3,22-23; Psalm 5,4; Jesaja 50,4; Psalm 143,8.\",\"Prayer fragment: \\\"Höre meine Stimme am Morgen\\\" (Psalm 5,4) wurde als kurzer biblischer Gebetsschnipsel aufgenommen.\",\"Source handling: Bibelstellen geprüft; Tageslosung für Mittwoch, 02.12.2026: Jesaja 55,3; Lehrtext: Hebräer 2,1.\",\"Theological key: Christliche Hoffnung gründet in Gott und seiner verheißenen Zukunft. Sie ist mehr als gute Stimmung und trägt auch dann, wenn der Tag ungewiss beginnt.\",\"Theological key: Das Morgenlob verschweigt Dunkelheit und Leid nicht, macht sie aber nicht zum Mittelpunkt. Es beginnt mit Gott, von dem Licht, Leben und Erneuerung erwartet werden.\",\"Spiritual tone: Lob, Dank, Staunen, Vertrauen, Erwartung und ruhige Zuversicht. Keine Leistungsforderung und kein Appellkatalog.\",\"Language: Kurze, einfache und poetisch klare Sätze. Konkrete Bilder des Morgens und der Schöpfung verwenden, ohne kitschig zu werden.\",\"Language: Möglichst wenig kirchliche Binnenbegriffe. Das Gebet soll auch für Menschen zugänglich sein, die mit traditioneller Gebetssprache wenig anfangen können.\",\"Ending: Mit einem Satz des Vertrauens oder Lobes enden, der in den Tag mitgenommen werden kann.\",\"Web geprüft: Tageslosung und Lehrtext für 02.12.2026 verifiziert.\"]},\"platforms\":{\"facebook\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Atem geht. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben. Du sagst: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\nDarum halte ich heute mein Herz offen für dein Wort.\\n\\nHöre meine Stimme am Morgen (Psalm 5,4).\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nDu bist da, bevor ich etwas leiste. Deine Güte ist schon wach. Deine Hoffnung reicht weiter als meine Pläne.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang. Und du gehst mit.\",\"headline\":\"Morgengebet: Du bist mein Anfang\"},\"instagram\":{\"caption\":\"Gott, dieser Morgen ist nicht selbstverständlich.\\nDas erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\nDarum halte ich heute mein Herz offen für dein Wort.\\n\\n„Höre meine Stimme am Morgen“ (Psalm 5,4).\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang. Und du gehst mit.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Gott,\\ndieser Morgen ist nicht selbstverständlich.\"},{\"type\":\"text\",\"text\":\"Das erste Licht liegt auf den Dächern.\\nDer Tag öffnet sich.\"},{\"type\":\"text\",\"text\":\"Du rufst uns ins Leben:\\n„Hört, so werdet ihr leben“\\n(Jesaja 55,3).\"},{\"type\":\"text\",\"text\":\"„Höre meine Stimme am Morgen“\\n(Psalm 5,4).\"},{\"type\":\"text\",\"text\":\"Nimm meine Unruhe.\\nSammle meine Gedanken.\\nRichte meinen Blick auf das,\\nwas trägt.\"},{\"type\":\"text\",\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang.\\nUnd du gehst mit.\"}]},\"mastodon\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\n„Höre meine Stimme am Morgen“ (Psalm 5,4).\\n\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nIch nehme diesen Tag aus deiner Hand. Du bist mein Anfang. Und du gehst mit.\"},\"bluesky\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\n\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nDu bist mein Anfang. Und du gehst mit.\"},\"story\":{\"slides\":[{\"text\":\"Gott,\\ndieser Morgen ist nicht selbstverständlich.\"},{\"text\":\"Das erste Licht liegt auf den Dächern.\\nDer Tag öffnet sich.\"},{\"text\":\"Du rufst uns ins Leben:\\n„Hört, so werdet ihr leben“\\nJesaja 55,3\"},{\"text\":\"Höre meine Stimme am Morgen.\\nPsalm 5,4\"},{\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang.\\nUnd du gehst mit.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht selbstverständlich.\",\"script\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich. Du rufst uns ins Leben: Hört, so werdet ihr leben. Darum halte ich heute mein Herz offen für dein Wort. Höre meine Stimme am Morgen. Nimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt. Ich nehme diesen Tag aus deiner Hand. Du bist mein Anfang. Und du gehst mit.\",\"shots\":[\"Frühes Licht über Dächern oder Bäumen\",\"Eine Tasse auf einer Fensterbank im Morgenlicht\",\"Nahaufnahme von Händen, die ruhig auf einem Tisch liegen\",\"Leichte Bewegung von Vorhängen im offenen Fenster\",\"Weg oder Gehsteig im weichen Morgenlicht\"],\"duration_seconds\":28}},\"visual\":{\"concept\":\"Stiller Wintermorgen in einer Stadt oder am Dorfrand. Klares erstes Licht. Einfache, ruhige Komposition. Nah an alltäglichen Morgenbildern: Fenster, Dächer, Dampf, kahler Baum, offener Himmel.\",\"flux_prompt\":\"A calm early winter morning in Germany, soft natural dawn light over rooftops, subtle mist, a window with gentle light, minimal everyday scene, quiet hopeful mood, realistic photography, soft contrast, muted colors, contemplative atmosphere, no people posing, no typography\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein stiller Wintermorgen mit hellem ersten Licht über Dächern und einem Fenster im Vordergrund. Die Szene wirkt ruhig, klar und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelauswahl redaktionell gegen Hausübersetzung prüfen\",\"Tagesbezug am Morgen der Veröffentlichung noch einmal kurz gegen Wirkungston prüfen\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-01T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "description": null,
+      "name": "content_package",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Idee",
+              "in Arbeit",
+              "zur Prüfung",
+              "freigegeben",
+              "terminiert",
+              "veröffentlicht",
+              "verworfen"
+            ]
+          },
+          "needs_input": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "calendar_post_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "rubric": {
+                "type": "string",
+                "minLength": 1
+              },
+              "liturgical_source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "calendar_post_id",
+              "date",
+              "rubric",
+              "liturgical_source"
+            ],
+            "additionalProperties": false
+          },
+          "editorial_core": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "main_message": {
+                "type": "string"
+              },
+              "audience": {
+                "type": "string"
+              },
+              "tone": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "source_notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "title",
+              "main_message",
+              "audience",
+              "tone",
+              "source_notes"
+            ],
+            "additionalProperties": false
+          },
+          "platforms": {
+            "type": "object",
+            "properties": {
+              "facebook": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "headline": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text",
+                  "headline"
+                ],
+                "additionalProperties": false
+              },
+              "instagram": {
+                "type": "object",
+                "properties": {
+                  "caption": {
+                    "type": "string"
+                  },
+                  "carousel": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "caption",
+                  "carousel"
+                ],
+                "additionalProperties": false
+              },
+              "mastodon": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "bluesky": {
+                "default": {
+                  "text": ""
+                },
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "story": {
+                "type": "object",
+                "properties": {
+                  "slides": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "slides"
+                ],
+                "additionalProperties": false
+              },
+              "reel": {
+                "type": "object",
+                "properties": {
+                  "hook": {
+                    "type": "string"
+                  },
+                  "script": {
+                    "type": "string"
+                  },
+                  "shots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "duration_seconds": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "hook",
+                  "script",
+                  "shots",
+                  "duration_seconds"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "facebook",
+              "instagram",
+              "mastodon",
+              "bluesky",
+              "story",
+              "reel"
+            ],
+            "additionalProperties": false
+          },
+          "visual": {
+            "type": "object",
+            "properties": {
+              "concept": {
+                "type": "string"
+              },
+              "flux_prompt": {
+                "type": "string"
+              },
+              "negative_prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formats": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "alt_text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "concept",
+              "flux_prompt",
+              "negative_prompt",
+              "formats",
+              "alt_text"
+            ],
+            "additionalProperties": false
+          },
+          "qa": {
+            "type": "object",
+            "properties": {
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "approved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "warnings",
+              "approved"
+            ],
+            "additionalProperties": false
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "generated_at": {
+                "type": "string"
+              },
+              "prompt_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assets": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "model",
+              "generated_at",
+              "prompt_version",
+              "assets"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "needs_input",
+          "source",
+          "editorial_core",
+          "platforms",
+          "visual",
+          "qa",
+          "metadata"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 15029,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2130,
+    "output_tokens_details": {
+      "reasoning_tokens": 135
+    },
+    "total_tokens": 17159
+  },
+  "user": null,
+  "metadata": {},
+  "output_text": "{\"id\":\"prayer-morning-2026-12-02\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-02\",\"date\":\"2026-12-02\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"Herrnhuter Losungen, 02.12.2026\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Den neuen Tag als Morgenlob beginnen: sich auf Gott ausrichten, Gottes Gegenwart und Güte wahrnehmen und aus christlicher Hoffnung in den Tag gehen.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Goal: Ein kurzes Morgenlob, das den neuen Tag bewusst vor Gott beginnt und die Aufmerksamkeit zuerst auf Gott richtet.\",\"Column: Gebet am Morgen\",\"Production mode: weitgehend vorproduzierbar; am Morgen der Veröffentlichung nur auf stimmigen Tagesbezug prüfen.\",\"Ausrichtung: Gott anreden und loben. Gottes Gegenwart, Treue, Güte, Schöpferkraft, Barmherzigkeit oder verheißene Zukunft in den Mittelpunkt stellen.\",\"Abgrenzung: Keine Nachrichtenschau und keine konkreten Fürbitten für aktuelle Ereignisse, Länder, Gruppen oder Einzelne. Solche Anliegen gehören in das Abendgebet.\",\"Prayer structure: Vor Gott ankommen | Gott mit einem Namen oder Bild anreden | den neuen Morgen und das Leben als Gabe wahrnehmen | einen kurzen Gebetsschnipsel aufnehmen | Hoffnung und Vertrauen aussprechen | den Tag offen und zuversichtlich aus Gottes Hand annehmen.\",\"Bible reference selection: Für jeden Morgen mehrere passende Bibelstellen erwägen, daraus zufällig eine auswählen und Psalm 118,24 nicht als tägliche Standardstelle verwenden; die Stelle darf gelegentlich vorkommen.\",\"Ausgewählte Bibelstelle für dieses Morgengebet: Jesaja 55,3.\",\"Weitere erwogene Stellen: Klagelieder 3,22-23; Psalm 5,4; Jesaja 50,4; Psalm 143,8.\",\"Prayer fragment: \\\"Höre meine Stimme am Morgen\\\" (Psalm 5,4) wurde als kurzer biblischer Gebetsschnipsel aufgenommen.\",\"Source handling: Bibelstellen geprüft; Tageslosung für Mittwoch, 02.12.2026: Jesaja 55,3; Lehrtext: Hebräer 2,1.\",\"Theological key: Christliche Hoffnung gründet in Gott und seiner verheißenen Zukunft. Sie ist mehr als gute Stimmung und trägt auch dann, wenn der Tag ungewiss beginnt.\",\"Theological key: Das Morgenlob verschweigt Dunkelheit und Leid nicht, macht sie aber nicht zum Mittelpunkt. Es beginnt mit Gott, von dem Licht, Leben und Erneuerung erwartet werden.\",\"Spiritual tone: Lob, Dank, Staunen, Vertrauen, Erwartung und ruhige Zuversicht. Keine Leistungsforderung und kein Appellkatalog.\",\"Language: Kurze, einfache und poetisch klare Sätze. Konkrete Bilder des Morgens und der Schöpfung verwenden, ohne kitschig zu werden.\",\"Language: Möglichst wenig kirchliche Binnenbegriffe. Das Gebet soll auch für Menschen zugänglich sein, die mit traditioneller Gebetssprache wenig anfangen können.\",\"Ending: Mit einem Satz des Vertrauens oder Lobes enden, der in den Tag mitgenommen werden kann.\",\"Web geprüft: Tageslosung und Lehrtext für 02.12.2026 verifiziert.\"]},\"platforms\":{\"facebook\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Atem geht. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben. Du sagst: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\nDarum halte ich heute mein Herz offen für dein Wort.\\n\\nHöre meine Stimme am Morgen (Psalm 5,4).\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nDu bist da, bevor ich etwas leiste. Deine Güte ist schon wach. Deine Hoffnung reicht weiter als meine Pläne.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang. Und du gehst mit.\",\"headline\":\"Morgengebet: Du bist mein Anfang\"},\"instagram\":{\"caption\":\"Gott, dieser Morgen ist nicht selbstverständlich.\\nDas erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\nDarum halte ich heute mein Herz offen für dein Wort.\\n\\n„Höre meine Stimme am Morgen“ (Psalm 5,4).\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang. Und du gehst mit.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Gott,\\ndieser Morgen ist nicht selbstverständlich.\"},{\"type\":\"text\",\"text\":\"Das erste Licht liegt auf den Dächern.\\nDer Tag öffnet sich.\"},{\"type\":\"text\",\"text\":\"Du rufst uns ins Leben:\\n„Hört, so werdet ihr leben“\\n(Jesaja 55,3).\"},{\"type\":\"text\",\"text\":\"„Höre meine Stimme am Morgen“\\n(Psalm 5,4).\"},{\"type\":\"text\",\"text\":\"Nimm meine Unruhe.\\nSammle meine Gedanken.\\nRichte meinen Blick auf das,\\nwas trägt.\"},{\"type\":\"text\",\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang.\\nUnd du gehst mit.\"}]},\"mastodon\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\n„Höre meine Stimme am Morgen“ (Psalm 5,4).\\n\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nIch nehme diesen Tag aus deiner Hand. Du bist mein Anfang. Und du gehst mit.\"},\"bluesky\":{\"text\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich.\\n\\nDu rufst uns ins Leben: „Hört, so werdet ihr leben“ (Jesaja 55,3).\\n\\nNimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt.\\n\\nDu bist mein Anfang. Und du gehst mit.\"},\"story\":{\"slides\":[{\"text\":\"Gott,\\ndieser Morgen ist nicht selbstverständlich.\"},{\"text\":\"Das erste Licht liegt auf den Dächern.\\nDer Tag öffnet sich.\"},{\"text\":\"Du rufst uns ins Leben:\\n„Hört, so werdet ihr leben“\\nJesaja 55,3\"},{\"text\":\"Höre meine Stimme am Morgen.\\nPsalm 5,4\"},{\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist mein Anfang.\\nUnd du gehst mit.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht selbstverständlich.\",\"script\":\"Gott, dieser Morgen ist nicht selbstverständlich. Das erste Licht liegt auf den Dächern. Der Tag öffnet sich. Du rufst uns ins Leben: Hört, so werdet ihr leben. Darum halte ich heute mein Herz offen für dein Wort. Höre meine Stimme am Morgen. Nimm meine Unruhe. Sammle meine Gedanken. Richte meinen Blick auf das, was trägt. Ich nehme diesen Tag aus deiner Hand. Du bist mein Anfang. Und du gehst mit.\",\"shots\":[\"Frühes Licht über Dächern oder Bäumen\",\"Eine Tasse auf einer Fensterbank im Morgenlicht\",\"Nahaufnahme von Händen, die ruhig auf einem Tisch liegen\",\"Leichte Bewegung von Vorhängen im offenen Fenster\",\"Weg oder Gehsteig im weichen Morgenlicht\"],\"duration_seconds\":28}},\"visual\":{\"concept\":\"Stiller Wintermorgen in einer Stadt oder am Dorfrand. Klares erstes Licht. Einfache, ruhige Komposition. Nah an alltäglichen Morgenbildern: Fenster, Dächer, Dampf, kahler Baum, offener Himmel.\",\"flux_prompt\":\"A calm early winter morning in Germany, soft natural dawn light over rooftops, subtle mist, a window with gentle light, minimal everyday scene, quiet hopeful mood, realistic photography, soft contrast, muted colors, contemplative atmosphere, no people posing, no typography\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein stiller Wintermorgen mit hellem ersten Licht über Dächern und einem Fenster im Vordergrund. Die Szene wirkt ruhig, klar und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelauswahl redaktionell gegen Hausübersetzung prüfen\",\"Tagesbezug am Morgen der Veröffentlichung noch einmal kurz gegen Wirkungston prüfen\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-01T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+}
