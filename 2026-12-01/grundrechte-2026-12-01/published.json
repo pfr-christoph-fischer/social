@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-01T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)"
+    ],
+    "id": "db207029-6566-4751-b2e4-30fc91d7478d",
+    "attemptCount": 1,
+    "remoteId": "18124654087975802",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:34.366Z",
+    "updatedAt": "2026-12-01T11:00:45.789Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-01T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst deinen Nächsten lieben wie dich selbst; ich bin der Herr. (Die Bibel, Levitikus 19,18)"
+    ],
+    "id": "3f881384-431b-4e39-828f-a530a44cb341",
+    "attemptCount": 1,
+    "remoteId": "117710706950305901",
+    "remoteUrl": "https://kirche.social/@christoph/117710706950305901",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:34.433Z",
+    "updatedAt": "2026-12-01T11:00:48.008Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
