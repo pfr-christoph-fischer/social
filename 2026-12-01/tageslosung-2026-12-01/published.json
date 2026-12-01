@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-01T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«"
+    ],
+    "id": "d9284ad2-666b-4ab2-8c41-5cc7a3925fa4",
+    "attemptCount": 1,
+    "remoteId": "18006916428040610",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:22.793Z",
+    "updatedAt": "2026-12-01T06:00:58.914Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-01",
+    "contentDate": "2026-12-01",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-01T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Kehrt zurück, ihr abtrünnigen Kinder, so will ich euch heilen von eurem Ungehorsam. »Siehe, wir kommen zu dir; denn du bist der HERR, unser Gott.«"
+    ],
+    "id": "45b174b7-9090-441f-9683-47bcc4e43e5e",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3ll27c2k22d",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3ll27c2k22d",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:22.818Z",
+    "updatedAt": "2026-12-01T06:01:03.469Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
