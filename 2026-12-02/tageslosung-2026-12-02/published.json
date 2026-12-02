@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-02T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!"
+    ],
+    "id": "d3707c96-3887-4be6-a154-0d24bb66d919",
+    "attemptCount": 1,
+    "remoteId": "18130163302926696",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:25.078Z",
+    "updatedAt": "2026-12-02T06:00:56.207Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-02T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!"
+    ],
+    "id": "e20a1992-5a02-4f65-80bf-330d7edb09ff",
+    "attemptCount": 1,
+    "remoteId": "117715190275549618",
+    "remoteUrl": "https://kirche.social/@christoph/117715190275549618",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:25.103Z",
+    "updatedAt": "2026-12-02T06:00:57.939Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
