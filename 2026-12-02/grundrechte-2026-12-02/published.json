@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-02T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)"
+    ],
+    "id": "0d2b0ef9-e062-4a3e-85a8-26dac12262a2",
+    "attemptCount": 1,
+    "remoteId": "17981122869005502",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:37.797Z",
+    "updatedAt": "2026-12-02T11:01:01.593Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-02T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)"
+    ],
+    "id": "2f2a5e1b-6e54-42e3-b48e-924781088ba0",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3ombu5gub26",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3ombu5gub26",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:37.857Z",
+    "updatedAt": "2026-12-02T11:01:12.963Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
