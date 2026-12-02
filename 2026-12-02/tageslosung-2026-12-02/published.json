@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-02T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!"
+    ],
+    "id": "eb086efe-d7e9-4e97-a168-68716619f956",
+    "attemptCount": 1,
+    "remoteId": "17959817865337429",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:25.127Z",
+    "updatedAt": "2026-12-02T06:01:11.102Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-02T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Neigt eure Ohren her und kommt her zu mir! Höret, so werdet ihr leben!"
+    ],
+    "id": "3a9aea61-9516-4981-94c3-042364a7b826",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3o3jhucaw2b",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3o3jhucaw2b",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:25.153Z",
+    "updatedAt": "2026-12-02T06:01:14.951Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
