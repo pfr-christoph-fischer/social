@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-02T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)"
+    ],
+    "id": "2f37c17c-b6dd-462d-b2a8-da022e2da024",
+    "attemptCount": 1,
+    "remoteId": "18004482563852980",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:37.650Z",
+    "updatedAt": "2026-12-02T11:00:47.389Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-02",
+    "contentDate": "2026-12-02",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-02T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person. (Allgemeine Erklärung der Menschenrechte, Artikel 3)"
+    ],
+    "id": "f79e8cdc-74ef-4502-8840-0f3e62587bb5",
+    "attemptCount": 1,
+    "remoteId": "117716369353212715",
+    "remoteUrl": "https://kirche.social/@christoph/117716369353212715",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:37.740Z",
+    "updatedAt": "2026-12-02T11:00:49.207Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
