@@ -1,0 +1,106 @@
+{
+  "id": "prayer-morning-2026-12-04",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "prayer-morning-2026-12-04",
+    "date": "2026-12-04",
+    "rubric": "Morgengebet",
+    "liturgical_source": ""
+  },
+  "editorial_core": {
+    "title": "Morgengebet",
+    "main_message": "Der Morgen ist Gabe. Gottes Güte ist neu. Aus seinem Licht wächst ruhige Hoffnung für diesen Tag.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "lobend",
+      "hoffnungsvoll",
+      "zugewandt"
+    ],
+    "source_notes": [
+      "Mehrere passende Bibelstellen erwogen: Psalm 143,8; Klagelieder 3,22-23; Psalm 5,4.",
+      "Ausgewählt für dieses Morgenlob: Klagelieder 3,22-23.",
+      "Kurzer Gebetsschnipsel aus der Bibel: „Deine Treue ist groß“ (Klagelieder 3,23).",
+      "Keine konkreten Fürbitten und keine Nachrichtenschau, gemäß Rubrik Morgengebet."
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "Morgengebet\n\nGott,\ndieser Morgen kommt nicht aus meinen Händen.\nEr ist dein Geschenk.\nLicht liegt auf den Dächern.\nDer Atem geht.\nDas Leben ist da.\n\nDeine Güte trägt mich.\nDeine Barmherzigkeit ist nicht verbraucht.\nSie ist neu an diesem Morgen.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)\n\nLass mich ruhig werden vor dir.\nNicht getrieben.\nNicht hart.\nNicht voller Sorge.\n\nÖffne meine Augen für das Gute.\nGib meinen Worten Freundlichkeit.\nGib meinen Schritten Frieden.\nUnd wenn dieser Tag eng wird,\nbleib du weit um mich.\n\nIch nehme diesen Tag aus deiner Hand.\nDu bist da.\nDas ist genug.\nAmen.",
+      "headline": "Morgengebet: Deine Güte ist neu"
+    },
+    "instagram": {
+      "caption": "Morgengebet\n\nGott,\ndieser Morgen ist dein Geschenk.\nDeine Barmherzigkeit ist neu.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)\n\nLass mich diesen Tag aus deiner Hand nehmen.\nMit wachem Herzen.\nMit ruhigen Worten.\nMit Hoffnung.\n\nAmen.",
+      "carousel": [
+        {
+          "type": "text",
+          "text": "Gott,\ndieser Morgen ist dein Geschenk."
+        },
+        {
+          "type": "text",
+          "text": "Deine Barmherzigkeit ist neu.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)"
+        },
+        {
+          "type": "text",
+          "text": "Ich nehme diesen Tag aus deiner Hand.\nDu bist da.\nDas ist genug."
+        }
+      ]
+    },
+    "mastodon": {
+      "text": "Morgengebet\n\nGott,\ndieser Morgen ist dein Geschenk.\nDeine Barmherzigkeit ist neu.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)\n\nLass mich diesen Tag aus deiner Hand nehmen.\nMit wachem Herzen.\nMit Hoffnung.\nAmen."
+    },
+    "bluesky": {
+      "text": "Morgengebet\n\nGott,\ndieser Morgen ist dein Geschenk.\nDeine Barmherzigkeit ist neu.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)\n\nIch nehme diesen Tag aus deiner Hand.\nAmen."
+    },
+    "story": {
+      "slides": [
+        {
+          "text": "Morgengebet\n\nGott,\ndieser Morgen ist dein Geschenk."
+        },
+        {
+          "text": "Deine Barmherzigkeit ist neu.\nDeine Treue ist groß.\n(Klagelieder 3,22-23)"
+        },
+        {
+          "text": "Ich nehme diesen Tag aus deiner Hand.\nDu bist da.\nDas ist genug."
+        }
+      ]
+    },
+    "reel": {
+      "hook": "Dieser Morgen ist nicht leer. Er ist Geschenk.",
+      "script": "Gott, dieser Morgen ist dein Geschenk. Licht liegt auf den Dächern. Das Leben ist da. Deine Barmherzigkeit ist neu. Deine Treue ist groß. Lass mich diesen Tag aus deiner Hand nehmen. Mit Ruhe. Mit Hoffnung. Mit offenen Augen. Du bist da. Das ist genug.",
+      "shots": [
+        "Frühes Morgenlicht an einem Fenster",
+        "Tau auf Blättern oder Gras",
+        "Eine ruhige Hand an einer Tasse",
+        "Blick in den hell werdenden Himmel",
+        "Langsamer Schritt auf einem Weg"
+      ],
+      "duration_seconds": 20
+    }
+  },
+  "visual": {
+    "concept": "Schlichter Morgenmoment mit weichem Winterlicht, Blick über Dächer oder in einen hell werdenden Himmel, ruhig und offen, ohne Menschenmenge, als Bild für neuen Anfang und stille Hoffnung.",
+    "flux_prompt": "A quiet early morning scene in December, soft winter dawn light over rooftops and pale sky, gentle atmosphere, minimal composition, natural colors, subtle signs of cold air, contemplative and hopeful mood, realistic photography style, no typography, no symbols, no crowd",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": "Ein stiller Morgenhimmel im weichen Winterlicht über einigen Dächern. Die Szene wirkt klar, ruhig und offen und vermittelt den Eindruck eines neuen Tagesbeginns."
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval",
+      "Bibelstelle ausgewählt und zu Veröffentlichung redaktionell gegen Tagesrhythmus prüfen.",
+      "Keine aktuellen Ereignisse aufgenommen, gemäß Abgrenzung der Rubrik Morgengebet."
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "generated_at": "2026-12-03T15:00:59.712Z",
+    "prompt_version": "1.1",
+    "assets": []
+  }
+}
