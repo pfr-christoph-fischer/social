@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-03T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich habe dich bereitet, dass du mein Knecht seist. Israel, ich vergesse dich nicht!",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Ich habe dich bereitet, dass du mein Knecht seist. Israel, ich vergesse dich nicht!"
+    ],
+    "id": "c11a0f1a-572c-468a-90ea-bdb4bb379312",
+    "attemptCount": 1,
+    "remoteId": "18134552911894958",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:27.349Z",
+    "updatedAt": "2026-12-03T06:00:58.343Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-03T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich habe dich bereitet, dass du mein Knecht seist. Israel, ich vergesse dich nicht!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Ich habe dich bereitet, dass du mein Knecht seist. Israel, ich vergesse dich nicht!"
+    ],
+    "id": "da36bbcf-8508-4146-8566-904224aae89e",
+    "attemptCount": 1,
+    "remoteId": "117720852779849990",
+    "remoteUrl": "https://kirche.social/@christoph/117720852779849990",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:27.383Z",
+    "updatedAt": "2026-12-03T06:01:00.946Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
