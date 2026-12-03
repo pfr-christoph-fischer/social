@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-03T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)"
+    ],
+    "id": "d3fff3f4-812f-47e7-8667-bc95c8aafad9",
+    "attemptCount": 1,
+    "remoteId": "18153188323567903",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:41.094Z",
+    "updatedAt": "2026-12-03T11:00:38.569Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-03T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)"
+    ],
+    "id": "4e2ad157-dbb2-4107-9859-4d4beabde359",
+    "attemptCount": 1,
+    "remoteId": "117722031091459348",
+    "remoteUrl": "https://kirche.social/@christoph/117722031091459348",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:41.157Z",
+    "updatedAt": "2026-12-03T11:00:40.502Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
