@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-03T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)"
+    ],
+    "id": "b85a96c5-9371-4e31-864d-646975e60f64",
+    "attemptCount": 1,
+    "remoteId": "18092708645274562",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:41.217Z",
+    "updatedAt": "2026-12-03T11:00:54.594Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-03",
+    "contentDate": "2026-12-03",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-03T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich. (Grundgesetz, Artikel 2 Absatz 2)"
+    ],
+    "id": "e12ff927-e0f7-48d5-b2e3-f00123cf6960",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3r4qcecg32b",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3r4qcecg32b",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:41.269Z",
+    "updatedAt": "2026-12-03T11:00:57.073Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
