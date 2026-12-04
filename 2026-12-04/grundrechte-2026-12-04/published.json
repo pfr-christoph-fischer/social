@@ -56,5 +56,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-04",
+    "contentDate": "2026-12-04",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-04T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)"
+    ],
+    "id": "4411973f-22cd-4697-b0bb-5271670a0641",
+    "attemptCount": 1,
+    "remoteId": "18277050763305560",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:44.711Z",
+    "updatedAt": "2026-12-04T11:00:59.695Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-04",
+    "contentDate": "2026-12-04",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-04T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)"
+    ],
+    "id": "c5fcb082-e012-45d1-9bbd-0c9ac3bd28b3",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3tn7frnu626",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3tn7frnu626",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:44.810Z",
+    "updatedAt": "2026-12-04T11:01:03.353Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
