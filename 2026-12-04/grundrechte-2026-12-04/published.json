@@ -113,5 +113,39 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-04",
+    "contentDate": "2026-12-04",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-04T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die Vertragsstaaten erkennen an, dass jedes Kind ein angeborenes Recht auf Leben hat. (UN-Kinderrechtskonvention, Artikel 6 Absatz 1)"
+    ],
+    "id": "8c425ac0-49f5-4da3-a443-f91f33672675",
+    "attemptCount": 2,
+    "remoteId": "117727711757829303",
+    "remoteUrl": "https://kirche.social/@christoph/117727711757829303",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:44.625Z",
+    "updatedAt": "2026-12-04T11:05:20.713Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": [
+      {
+        "at": "2026-12-04T11:00:46.997Z",
+        "error": "fetch failed",
+        "attempt": 1
+      }
+    ]
   }
 ]
