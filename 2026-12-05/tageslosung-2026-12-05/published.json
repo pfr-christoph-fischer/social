@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-05T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott."
+    ],
+    "id": "f9bda109-19b8-43ce-81f3-51a5e433a413",
+    "attemptCount": 1,
+    "remoteId": "18095298488696197",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:31.834Z",
+    "updatedAt": "2026-12-05T06:00:40.074Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-05T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott."
+    ],
+    "id": "9317e47c-148c-41fb-b5f4-6a994f4721e6",
+    "attemptCount": 1,
+    "remoteId": "117732176126573546",
+    "remoteUrl": "https://kirche.social/@christoph/117732176126573546",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:31.857Z",
+    "updatedAt": "2026-12-05T06:00:41.440Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
