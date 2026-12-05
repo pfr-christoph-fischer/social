@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-05T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Vertragsstaaten gewährleisten in größtmöglichem Umfang das Überleben und die Entwicklung des Kindes. (UN-Kinderrechtskonvention, Artikel 6 Absatz 2)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Die Vertragsstaaten gewährleisten in größtmöglichem Umfang das Überleben und die Entwicklung des Kindes. (UN-Kinderrechtskonvention, Artikel 6 Absatz 2)"
+    ],
+    "id": "6dbfd98d-6252-45ce-b349-554fb22e0bb0",
+    "attemptCount": 1,
+    "remoteId": "18139882408711904",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:47.821Z",
+    "updatedAt": "2026-12-05T11:00:38.422Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-05T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Vertragsstaaten gewährleisten in größtmöglichem Umfang das Überleben und die Entwicklung des Kindes. (UN-Kinderrechtskonvention, Artikel 6 Absatz 2)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die Vertragsstaaten gewährleisten in größtmöglichem Umfang das Überleben und die Entwicklung des Kindes. (UN-Kinderrechtskonvention, Artikel 6 Absatz 2)"
+    ],
+    "id": "5ca1c124-3e55-44b3-9c2d-b8f7fe931906",
+    "attemptCount": 1,
+    "remoteId": "117733355667592105",
+    "remoteUrl": "https://kirche.social/@christoph/117733355667592105",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:47.878Z",
+    "updatedAt": "2026-12-05T11:00:39.893Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
