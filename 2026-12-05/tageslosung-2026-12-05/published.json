@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-05T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott."
+    ],
+    "id": "bdfcd904-56cf-4695-bfac-1a23007501c2",
+    "attemptCount": 1,
+    "remoteId": "18131091566484558",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:31.879Z",
+    "updatedAt": "2026-12-05T06:00:53.232Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-05",
+    "contentDate": "2026-12-05",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-05T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Ich bin der Erste, und ich bin der Letzte, und außer mir ist kein Gott."
+    ],
+    "id": "02f124e2-8d6f-41c8-ba9b-ff21d82f7950",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3vmvnr6p326",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3vmvnr6p326",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:31.900Z",
+    "updatedAt": "2026-12-05T06:00:55.613Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
