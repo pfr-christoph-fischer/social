@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-06T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst nicht töten. (Die Bibel, Exodus 20,13)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst nicht töten. (Die Bibel, Exodus 20,13)"
+    ],
+    "id": "60959739-a2ba-4781-a372-4e468ce72943",
+    "attemptCount": 1,
+    "remoteId": "18150196027585829",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:51.373Z",
+    "updatedAt": "2026-12-06T11:00:58.013Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-06T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst nicht töten. (Die Bibel, Exodus 20,13)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst nicht töten. (Die Bibel, Exodus 20,13)"
+    ],
+    "id": "8cdc09aa-1c4d-44db-8c0c-a15b768c1eb4",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n3yo566xyu23",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n3yo566xyu23",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:51.441Z",
+    "updatedAt": "2026-12-06T11:01:00.694Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
