@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-06T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst nicht töten. (Die Bibel, Exodus 20,13)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst nicht töten. (Die Bibel, Exodus 20,13)"
+    ],
+    "id": "4ec8e0ae-80ca-417e-8a14-f57c2e22fffe",
+    "attemptCount": 1,
+    "remoteId": "17912635815668276",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:51.257Z",
+    "updatedAt": "2026-12-06T11:00:44.687Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-06T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst nicht töten. (Die Bibel, Exodus 20,13)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst nicht töten. (Die Bibel, Exodus 20,13)"
+    ],
+    "id": "f40094ab-bc00-4a5f-8e4f-70d55fe34cbf",
+    "attemptCount": 1,
+    "remoteId": "117739018378962470",
+    "remoteUrl": "https://kirche.social/@christoph/117739018378962470",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:51.321Z",
+    "updatedAt": "2026-12-06T11:00:45.930Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
