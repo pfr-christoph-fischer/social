@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-06T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wer Dank opfert, der preiset mich, und da ist der Weg, dass ich ihm zeige das Heil Gottes.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Wer Dank opfert, der preiset mich, und da ist der Weg, dass ich ihm zeige das Heil Gottes."
+    ],
+    "id": "62f2f23f-e671-4e52-b3e3-946b8b58a5ad",
+    "attemptCount": 1,
+    "remoteId": "17921026200265835",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:34.338Z",
+    "updatedAt": "2026-12-06T06:00:47.967Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-06",
+    "contentDate": "2026-12-06",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-06T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wer Dank opfert, der preiset mich, und da ist der Weg, dass ich ihm zeige das Heil Gottes.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Wer Dank opfert, der preiset mich, und da ist der Weg, dass ich ihm zeige das Heil Gottes."
+    ],
+    "id": "5c302a87-47f8-4943-9635-75751ecc0d45",
+    "attemptCount": 1,
+    "remoteId": "117737838984619797",
+    "remoteUrl": "https://kirche.social/@christoph/117737838984619797",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:34.383Z",
+    "updatedAt": "2026-12-06T06:00:49.851Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
