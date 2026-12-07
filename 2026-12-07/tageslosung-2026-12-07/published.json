@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-07T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein."
+    ],
+    "id": "0efc611e-f522-4a01-921c-e64bba557033",
+    "attemptCount": 1,
+    "remoteId": "18084929060549615",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:36.773Z",
+    "updatedAt": "2026-12-07T06:01:29.769Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-07T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein."
+    ],
+    "id": "80ee6577-cad2-4cef-bd60-c5e864358693",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n42nuxkkv62v",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n42nuxkkv62v",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:36.789Z",
+    "updatedAt": "2026-12-07T06:01:44.825Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
