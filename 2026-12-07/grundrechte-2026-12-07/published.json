@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-07T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden; Sklaverei und Sklavenhandel sind in allen ihren Formen verboten. (Allgemeine Erklärung der Menschenrechte, Artikel 4)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden; Sklaverei und Sklavenhandel sind in allen ihren Formen verboten. (Allgemeine Erklärung der Menschenrechte, Artikel 4)"
+    ],
+    "id": "439db986-a719-40cb-bfcc-482446445a0e",
+    "attemptCount": 1,
+    "remoteId": "18034849121877084",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:53.969Z",
+    "updatedAt": "2026-12-07T11:00:44.547Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-07T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden; Sklaverei und Sklavenhandel sind in allen ihren Formen verboten. (Allgemeine Erklärung der Menschenrechte, Artikel 4)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden; Sklaverei und Sklavenhandel sind in allen ihren Formen verboten. (Allgemeine Erklärung der Menschenrechte, Artikel 4)"
+    ],
+    "id": "54f78a8c-a8de-4bde-937a-5b2d0b0efd39",
+    "attemptCount": 1,
+    "remoteId": "117744680707492440",
+    "remoteUrl": "https://kirche.social/@christoph/117744680707492440",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:54.040Z",
+    "updatedAt": "2026-12-07T11:00:46.213Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
