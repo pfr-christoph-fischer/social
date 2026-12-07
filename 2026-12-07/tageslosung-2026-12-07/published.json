@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-07T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein."
+    ],
+    "id": "8936fc5e-bbde-4122-a315-51f0b0c111f9",
+    "attemptCount": 1,
+    "remoteId": "18655567762019134",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:36.737Z",
+    "updatedAt": "2026-12-07T06:01:05.640Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-07",
+    "contentDate": "2026-12-07",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-07T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "In Gottes Hand sind die Tiefen der Erde, und die Höhen der Berge sind auch sein."
+    ],
+    "id": "64600433-9c44-46b0-9568-3d2171cb8700",
+    "attemptCount": 1,
+    "remoteId": "117743503027822039",
+    "remoteUrl": "https://kirche.social/@christoph/117743503027822039",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:36.755Z",
+    "updatedAt": "2026-12-07T06:01:16.458Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
