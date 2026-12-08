@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-08T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)"
+    ],
+    "id": "469b34ae-0a17-430a-a282-6c829654ec65",
+    "attemptCount": 1,
+    "remoteId": "18122474236805898",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:57.171Z",
+    "updatedAt": "2026-12-08T11:00:42.589Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-08T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)"
+    ],
+    "id": "1157730e-5271-4461-a588-fb5ffd19eced",
+    "attemptCount": 1,
+    "remoteId": "117750342907871377",
+    "remoteUrl": "https://kirche.social/@christoph/117750342907871377",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:57.235Z",
+    "updatedAt": "2026-12-08T11:00:44.665Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
