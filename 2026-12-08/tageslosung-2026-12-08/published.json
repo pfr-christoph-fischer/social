@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-08T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!"
+    ],
+    "id": "53b69b63-c221-4694-b492-9a02d85d30e3",
+    "attemptCount": 1,
+    "remoteId": "18027685259716972",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:38.937Z",
+    "updatedAt": "2026-12-08T06:01:03.676Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-08T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!"
+    ],
+    "id": "02bdd360-905a-41b7-bd08-63962cd29025",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n456cqjjng2e",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n456cqjjng2e",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:38.962Z",
+    "updatedAt": "2026-12-08T06:01:06.481Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
