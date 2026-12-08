@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-08T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!"
+    ],
+    "id": "1cb118b9-a4a0-4884-bf80-3d9258d171e0",
+    "attemptCount": 1,
+    "remoteId": "18095622098231138",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:38.880Z",
+    "updatedAt": "2026-12-08T06:00:49.385Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-08T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Singet dem HERRN und lobet seinen Namen, verkündet von Tag zu Tag sein Heil!"
+    ],
+    "id": "917ee4cd-7840-40cb-97e2-f428c05a2757",
+    "attemptCount": 1,
+    "remoteId": "117749163665385303",
+    "remoteUrl": "https://kirche.social/@christoph/117749163665385303",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:38.915Z",
+    "updatedAt": "2026-12-08T06:00:50.694Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
