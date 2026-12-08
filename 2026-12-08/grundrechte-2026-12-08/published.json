@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-08T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)"
+    ],
+    "id": "8a09d251-a50d-4ad3-8b8b-f8930ce2cac3",
+    "attemptCount": 1,
+    "remoteId": "18110107910642943",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:57.299Z",
+    "updatedAt": "2026-12-08T11:01:04.650Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-08",
+    "contentDate": "2026-12-08",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-08T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. (Allgemeine Erklärung der Menschenrechte, Artikel 5)"
+    ],
+    "id": "2dd549e9-0692-40cc-9a6e-a3c2f9305d9b",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n45p37qtgy2v",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n45p37qtgy2v",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:42:57.367Z",
+    "updatedAt": "2026-12-08T11:01:07.633Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
