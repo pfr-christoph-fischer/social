@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-09T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht."
+    ],
+    "id": "94d4315b-0bde-4f75-ace8-5eab8873fcb2",
+    "attemptCount": 1,
+    "remoteId": "17868010758694526",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:41.207Z",
+    "updatedAt": "2026-12-09T06:00:51.526Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-09T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht."
+    ],
+    "id": "359e631e-6673-4ebf-9330-c5555c13daaf",
+    "attemptCount": 1,
+    "remoteId": "117754826143510469",
+    "remoteUrl": "https://kirche.social/@christoph/117754826143510469",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:41.226Z",
+    "updatedAt": "2026-12-09T06:00:53.417Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
