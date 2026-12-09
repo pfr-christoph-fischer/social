@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-09T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht."
+    ],
+    "id": "9f1edafb-389f-4eea-b03d-3ec621adda1b",
+    "attemptCount": 1,
+    "remoteId": "17994837342115991",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:41.248Z",
+    "updatedAt": "2026-12-09T06:01:10.613Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-09T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Der Gerechte ist wie ein Baum, gepflanzt an den Wasserbächen, der seine Frucht bringt zu seiner Zeit, und seine Blätter verwelken nicht."
+    ],
+    "id": "2bea04fc-94d2-484a-ba1b-fa2a1a523104",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n47orvpbpi2d",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n47orvpbpi2d",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:41.281Z",
+    "updatedAt": "2026-12-09T06:01:14.855Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
