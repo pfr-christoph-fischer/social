@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-09T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf gegen seinen Willen zu Kriegsdienst mit der Waffe gezwungen werden. (Grundgesetz, Artikel 4 Absatz 3)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf gegen seinen Willen zu Kriegsdienst mit der Waffe gezwungen werden. (Grundgesetz, Artikel 4 Absatz 3)"
+    ],
+    "id": "e026ea1a-06e7-436b-beee-aeee8d091705",
+    "attemptCount": 1,
+    "remoteId": "18128206402923300",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:00.484Z",
+    "updatedAt": "2026-12-09T11:00:49.819Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-09",
+    "contentDate": "2026-12-09",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-09T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf gegen seinen Willen zu Kriegsdienst mit der Waffe gezwungen werden. (Grundgesetz, Artikel 4 Absatz 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf gegen seinen Willen zu Kriegsdienst mit der Waffe gezwungen werden. (Grundgesetz, Artikel 4 Absatz 3)"
+    ],
+    "id": "f377bbc8-0799-4837-bb70-815befb769e7",
+    "attemptCount": 1,
+    "remoteId": "117756005681256930",
+    "remoteUrl": "https://kirche.social/@christoph/117756005681256930",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:00.561Z",
+    "updatedAt": "2026-12-09T11:00:51.625Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
