@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-10T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat."
+    ],
+    "id": "b53d1498-65c3-4d76-a8e3-6491ee2aaf1d",
+    "attemptCount": 1,
+    "remoteId": "17997368685117867",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:43.417Z",
+    "updatedAt": "2026-12-10T06:00:49.354Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-10T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat."
+    ],
+    "id": "a8526d4f-f0c3-449a-bd4b-f11183b92042",
+    "attemptCount": 1,
+    "remoteId": "117760488287195892",
+    "remoteUrl": "https://kirche.social/@christoph/117760488287195892",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:43.440Z",
+    "updatedAt": "2026-12-10T06:00:50.774Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
