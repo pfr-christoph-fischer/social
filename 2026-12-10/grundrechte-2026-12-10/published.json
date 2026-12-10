@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-10T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich. (Grundgesetz, Artikel 4 Absatz 1)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich. (Grundgesetz, Artikel 4 Absatz 1)"
+    ],
+    "id": "190966a3-ee1e-4cc9-8c77-985229d0ba66",
+    "attemptCount": 1,
+    "remoteId": "18476839507140302",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:03.784Z",
+    "updatedAt": "2026-12-10T11:00:41.367Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-10T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich. (Grundgesetz, Artikel 4 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich. (Grundgesetz, Artikel 4 Absatz 1)"
+    ],
+    "id": "40af7af7-5415-4976-a204-d1fdd6464a8f",
+    "attemptCount": 1,
+    "remoteId": "117761667500100984",
+    "remoteUrl": "https://kirche.social/@christoph/117761667500100984",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:03.854Z",
+    "updatedAt": "2026-12-10T11:00:44.229Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
