@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-10T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat."
+    ],
+    "id": "5c06c82e-2421-43c5-81d9-c6e8377edbf0",
+    "attemptCount": 1,
+    "remoteId": "18033704504880031",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:43.462Z",
+    "updatedAt": "2026-12-10T06:01:06.354Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-10",
+    "contentDate": "2026-12-10",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-10T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Kommt her, höret zu alle, die ihr Gott fürchtet; ich will erzählen, was er an mir getan hat."
+    ],
+    "id": "e2f510d0-ccc0-4298-b7f4-35919c16b335",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4c7anwb2g26",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4c7anwb2g26",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:43.482Z",
+    "updatedAt": "2026-12-10T06:01:09.101Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
