@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-11",
+    "contentDate": "2026-12-11",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-11T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Siehe, es ist kein Wort auf meiner Zunge, das du, HERR, nicht alles wüsstest.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Siehe, es ist kein Wort auf meiner Zunge, das du, HERR, nicht alles wüsstest."
+    ],
+    "id": "02fe267a-aed8-418c-9d1c-ffe470dab2f6",
+    "attemptCount": 1,
+    "remoteId": "18158321698556913",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:45.735Z",
+    "updatedAt": "2026-12-11T06:00:47.991Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-11",
+    "contentDate": "2026-12-11",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-11T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Siehe, es ist kein Wort auf meiner Zunge, das du, HERR, nicht alles wüsstest.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Siehe, es ist kein Wort auf meiner Zunge, das du, HERR, nicht alles wüsstest."
+    ],
+    "id": "45251157-a5be-4674-a1df-4f1521469041",
+    "attemptCount": 1,
+    "remoteId": "117766150512654687",
+    "remoteUrl": "https://kirche.social/@christoph/117766150512654687",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:45.762Z",
+    "updatedAt": "2026-12-11T06:00:49.607Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
