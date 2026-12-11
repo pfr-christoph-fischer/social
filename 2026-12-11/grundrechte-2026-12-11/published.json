@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-11",
+    "contentDate": "2026-12-11",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-11T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die ungestörte Religionsausübung wird gewährleistet. (Grundgesetz, Artikel 4 Absatz 2)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Die ungestörte Religionsausübung wird gewährleistet. (Grundgesetz, Artikel 4 Absatz 2)"
+    ],
+    "id": "99aee670-be7d-4acf-882d-c675b3e56254",
+    "attemptCount": 1,
+    "remoteId": "17875614117647786",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:07.070Z",
+    "updatedAt": "2026-12-11T11:00:46.711Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-11",
+    "contentDate": "2026-12-11",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-11T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die ungestörte Religionsausübung wird gewährleistet. (Grundgesetz, Artikel 4 Absatz 2)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die ungestörte Religionsausübung wird gewährleistet. (Grundgesetz, Artikel 4 Absatz 2)"
+    ],
+    "id": "040a41c5-7ec1-4613-8be9-5537622afe25",
+    "attemptCount": 1,
+    "remoteId": "117767330061748512",
+    "remoteUrl": "https://kirche.social/@christoph/117767330061748512",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:07.128Z",
+    "updatedAt": "2026-12-11T11:00:47.965Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
