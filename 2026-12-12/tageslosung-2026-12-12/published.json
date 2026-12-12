@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-12",
+    "contentDate": "2026-12-12",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-12T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, schone dein Volk und lass dein Erbteil nicht zuschanden werden!",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "HERR, schone dein Volk und lass dein Erbteil nicht zuschanden werden!"
+    ],
+    "id": "ca2ed1c6-1eac-4ea4-9576-bc06a44b0fe1",
+    "attemptCount": 1,
+    "remoteId": "18021705995745839",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:47.966Z",
+    "updatedAt": "2026-12-12T06:01:06.965Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-12",
+    "contentDate": "2026-12-12",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-12T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, schone dein Volk und lass dein Erbteil nicht zuschanden werden!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "HERR, schone dein Volk und lass dein Erbteil nicht zuschanden werden!"
+    ],
+    "id": "c834377e-d9b2-40c1-92fe-5153872c64cf",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4ha6jfmg62v",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4ha6jfmg62v",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:47.988Z",
+    "updatedAt": "2026-12-12T06:01:09.581Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
