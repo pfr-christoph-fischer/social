@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-13",
+    "contentDate": "2026-12-13",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-13T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Frau nahm von der Frucht und aß und gab ihrem Mann, der bei ihr war, auch davon und er aß.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Die Frau nahm von der Frucht und aß und gab ihrem Mann, der bei ihr war, auch davon und er aß."
+    ],
+    "id": "0bd9de60-45be-42c4-b074-0b6b092bfb18",
+    "attemptCount": 1,
+    "remoteId": "18446811610195754",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:50.163Z",
+    "updatedAt": "2026-12-13T06:01:17.209Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-13",
+    "contentDate": "2026-12-13",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-13T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Die Frau nahm von der Frucht und aß und gab ihrem Mann, der bei ihr war, auch davon und er aß.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Die Frau nahm von der Frucht und aß und gab ihrem Mann, der bei ihr war, auch davon und er aß."
+    ],
+    "id": "0cc9c796-3c2b-4ea6-a5a7-3d3b89065d9f",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4jqnqi5po2v",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4jqnqi5po2v",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:50.185Z",
+    "updatedAt": "2026-12-13T06:01:19.664Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
