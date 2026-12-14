@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-14",
+    "contentDate": "2026-12-14",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-14T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)"
+    ],
+    "id": "49327d75-55b1-4f9c-a29a-649323f9f7d4",
+    "attemptCount": 1,
+    "remoteId": "18118463483234893",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:16.043Z",
+    "updatedAt": "2026-12-14T11:00:50.879Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-14",
+    "contentDate": "2026-12-14",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-14T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)"
+    ],
+    "id": "c3013f9d-c410-44ac-ac1d-4100ebf2c36b",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4mrucvn3z23",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4mrucvn3z23",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:16.107Z",
+    "updatedAt": "2026-12-14T11:00:52.925Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
