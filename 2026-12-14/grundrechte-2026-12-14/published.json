@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-14",
+    "contentDate": "2026-12-14",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-14T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)"
+    ],
+    "id": "318b0759-5c25-48e1-ab69-17ec043cc465",
+    "attemptCount": 1,
+    "remoteId": "18121584878044363",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:15.923Z",
+    "updatedAt": "2026-12-14T11:00:36.577Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-14",
+    "contentDate": "2026-12-14",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-14T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Selig sind, die Frieden stiften; denn sie werden Gottes Kinder heißen. (Die Bibel, Matthäus 5,9)"
+    ],
+    "id": "6353b5fd-4f19-4c1b-97e8-f6ac58f626f9",
+    "attemptCount": 1,
+    "remoteId": "117784316340634970",
+    "remoteUrl": "https://kirche.social/@christoph/117784316340634970",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:15.989Z",
+    "updatedAt": "2026-12-14T11:00:38.024Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
