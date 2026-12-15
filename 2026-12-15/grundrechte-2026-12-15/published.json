@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-15",
+    "contentDate": "2026-12-15",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-15T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten. (Grundgesetz, Artikel 5 Absatz 1)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten. (Grundgesetz, Artikel 5 Absatz 1)"
+    ],
+    "id": "f91fc1e7-2faf-4f74-8e8f-8e09ca6c1a79",
+    "attemptCount": 1,
+    "remoteId": "18134669875883472",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:18.927Z",
+    "updatedAt": "2026-12-15T11:00:46.829Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-15",
+    "contentDate": "2026-12-15",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-15T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten. (Grundgesetz, Artikel 5 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten. (Grundgesetz, Artikel 5 Absatz 1)"
+    ],
+    "id": "11e159f0-c0e4-44ab-84fb-78b688eeec14",
+    "attemptCount": 1,
+    "remoteId": "117789979345510476",
+    "remoteUrl": "https://kirche.social/@christoph/117789979345510476",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:18.990Z",
+    "updatedAt": "2026-12-15T11:00:48.604Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
