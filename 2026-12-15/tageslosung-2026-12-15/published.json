@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-15",
+    "contentDate": "2026-12-15",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-15T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wasche dein Herz von der Bosheit, auf dass dir geholfen werde. Wie lange wollen bei dir bleiben deine heillosen Gedanken?",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Wasche dein Herz von der Bosheit, auf dass dir geholfen werde. Wie lange wollen bei dir bleiben deine heillosen Gedanken?"
+    ],
+    "id": "433df08e-45bb-4de0-aea0-994f0c3e8fc6",
+    "attemptCount": 1,
+    "remoteId": "18120746018269595",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:54.451Z",
+    "updatedAt": "2026-12-15T06:00:54.464Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-15",
+    "contentDate": "2026-12-15",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-15T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wasche dein Herz von der Bosheit, auf dass dir geholfen werde. Wie lange wollen bei dir bleiben deine heillosen Gedanken?",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Wasche dein Herz von der Bosheit, auf dass dir geholfen werde. Wie lange wollen bei dir bleiben deine heillosen Gedanken?"
+    ],
+    "id": "cc8134ce-65bc-4928-9882-8d3767d184b7",
+    "attemptCount": 1,
+    "remoteId": "117788800239995836",
+    "remoteUrl": "https://kirche.social/@christoph/117788800239995836",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:54.471Z",
+    "updatedAt": "2026-12-15T06:00:56.982Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
