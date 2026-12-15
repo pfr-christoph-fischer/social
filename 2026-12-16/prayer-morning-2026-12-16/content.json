@@ -1,0 +1,113 @@
+{
+  "id": "prayer-morning-2026-12-16",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "prayer-morning-2026-12-16",
+    "date": "2026-12-16",
+    "rubric": "Morgengebet",
+    "liturgical_source": ""
+  },
+  "editorial_core": {
+    "title": "Morgengebet",
+    "main_message": "Der Morgen beginnt nicht mit Druck, sondern mit Gottes neuer Güte. Wer auf Gott schaut, kann den Tag offen und zuversichtlich annehmen.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "lobend",
+      "hoffnungsvoll",
+      "zugewandt"
+    ],
+    "source_notes": [
+      "Gewählte Bibelstelle nach Prüfung mehrerer passender Morgenstellen: Psalm 5,4; Psalm 143,8; Klagelieder 3,22-23. Ausgewählt wurde Klagelieder 3,22-23.",
+      "Bibelwort geprüft via Bibleserver: Klagelieder 3,22-23: Gottes Barmherzigkeit ist alle Morgen neu.",
+      "Kurzer Gebetsschnipsel aus dem Bibeltext aufgenommen, keine aktuellen Fürbitten, keine Nachrichtenschau.",
+      "Tagesbezug bleibt allgemein und passt zur Rubrik Morgengebet."
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "Gott, dieser Morgen ist nicht leer. Er kommt aus deiner Hand.\n\nDeine Güte ist neu über diesem Tag. Deine Barmherzigkeit hat nicht aufgehört. Noch bevor ich leisten, antworten oder entscheiden muss, darf ich bei dir ankommen.\n\n\"Deine Treue ist groß\" (nach Klagelieder 3,22-23).\n\nLege Licht auf meine Gedanken. Gib Ruhe in alles, was mich drängt. Öffne meinen Blick für das Gute, das heute wächst. Und halte mich, wenn der Tag anders wird als gedacht.\n\nIch nehme diesen Morgen aus deiner Hand.\nAmen.",
+      "headline": "Morgengebet: Deine Güte ist neu"
+    },
+    "instagram": {
+      "caption": "Gott, dieser Morgen ist nicht leer. Er kommt aus deiner Hand.\n\nDeine Güte ist neu über diesem Tag. Deine Barmherzigkeit hat nicht aufgehört. Noch bevor ich leisten muss, darf ich bei dir ankommen.\n\n\"Deine Treue ist groß\" (nach Klagelieder 3,22-23).\n\nIch nehme diesen Morgen aus deiner Hand.\nAmen.",
+      "carousel": [
+        {
+          "type": "text",
+          "text": "Dieser Morgen ist nicht leer. Er kommt aus Gottes Hand."
+        },
+        {
+          "type": "text",
+          "text": "Deine Güte ist neu über diesem Tag."
+        },
+        {
+          "type": "text",
+          "text": "\"Deine Treue ist groß\". Nach Klagelieder 3,22-23."
+        },
+        {
+          "type": "text",
+          "text": "Ich nehme diesen Morgen aus deiner Hand. Amen."
+        }
+      ]
+    },
+    "mastodon": {
+      "text": "Gott, dieser Morgen ist nicht leer. Er kommt aus deiner Hand.\n\nDeine Güte ist neu über diesem Tag. Deine Barmherzigkeit hat nicht aufgehört. Noch bevor ich leisten muss, darf ich bei dir ankommen.\n\n\"Deine Treue ist groß\" (nach Klagelieder 3,22-23).\n\nIch nehme diesen Morgen aus deiner Hand.\nAmen."
+    },
+    "bluesky": {
+      "text": "Gott, dieser Morgen ist nicht leer. Er kommt aus deiner Hand. Deine Güte ist neu über diesem Tag. \"Deine Treue ist groß\" (nach Klagelieder 3,22-23). Ich nehme diesen Morgen aus deiner Hand. Amen."
+    },
+    "story": {
+      "slides": [
+        {
+          "text": "Dieser Morgen ist nicht leer."
+        },
+        {
+          "text": "Er kommt aus Gottes Hand."
+        },
+        {
+          "text": "Deine Güte ist neu über diesem Tag."
+        },
+        {
+          "text": "Ich nehme diesen Morgen aus deiner Hand. Amen."
+        }
+      ]
+    },
+    "reel": {
+      "hook": "Dieser Morgen ist nicht leer.",
+      "script": "Gott, dieser Morgen ist nicht leer. Er kommt aus deiner Hand. Deine Güte ist neu über diesem Tag. Deine Barmherzigkeit hat nicht aufgehört. Noch bevor ich leisten muss, darf ich bei dir ankommen. Deine Treue ist groß. Ich nehme diesen Morgen aus deiner Hand. Amen.",
+      "shots": [
+        "Frühes Morgenlicht an einem Fenster",
+        "Eine Tasse auf einem stillen Tisch",
+        "Tau auf Blättern im ersten Licht",
+        "Ruhige Schritte auf einem Weg",
+        "Heller Himmel am frühen Morgen"
+      ],
+      "duration_seconds": 24
+    }
+  },
+  "visual": {
+    "concept": "Stiller Wintermorgen mit weichem ersten Licht, einfacher Alltagsszene und offenem Raum. Das Bild soll Ruhe, Neubeginn und getragene Hoffnung ausstrahlen.",
+    "flux_prompt": "A quiet winter morning scene, soft first daylight through a window, simple table with a cup, gentle natural light, dew or frost details, calm atmosphere, muted colors, hopeful and contemplative mood, realistic photography, minimalist composition, no people facing camera",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": "Ein stiller Morgen im weichen Licht. Auf einem einfachen Tisch steht eine Tasse am Fenster. Draußen liegt kühles Morgenlicht über Zweigen und Himmel. Die Szene wirkt ruhig, klar und hoffnungsvoll."
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval",
+      "Bibelstelle im Redaktionssystem gegen finale Übersetzungsfassung prüfen.",
+      "Am Morgen der Veröffentlichung nur auf stimmigen Tagesbezug prüfen; keine aktuellen Fürbitten ergänzen."
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "generated_at": "2026-12-15T15:01:21.293Z",
+    "prompt_version": "1.1",
+    "assets": []
+  }
+}
