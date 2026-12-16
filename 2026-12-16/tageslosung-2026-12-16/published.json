@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-16",
+    "contentDate": "2026-12-16",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-16T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst."
+    ],
+    "id": "3bd20c7c-a3e4-4fe0-a205-9d834c19866c",
+    "attemptCount": 1,
+    "remoteId": "18104828000420356",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:56.751Z",
+    "updatedAt": "2026-12-16T06:01:06.362Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-16",
+    "contentDate": "2026-12-16",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-16T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst."
+    ],
+    "id": "b56fb61e-5a71-417b-b32f-e24b10073139",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4rc26o3nm22",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4rc26o3nm22",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:56.769Z",
+    "updatedAt": "2026-12-16T06:01:09.092Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
