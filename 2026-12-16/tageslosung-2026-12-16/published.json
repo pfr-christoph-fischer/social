@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-16",
+    "contentDate": "2026-12-16",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-16T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst."
+    ],
+    "id": "a978d43d-b186-493f-bd6e-4100d94b9f8f",
+    "attemptCount": 1,
+    "remoteId": "18162963247519595",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:56.715Z",
+    "updatedAt": "2026-12-16T06:00:48.751Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-16",
+    "contentDate": "2026-12-16",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-16T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du sollst deinen Bruder nicht hassen in deinem Herzen, sondern du sollst deinen Nächsten zurechtweisen, damit du nicht seinetwegen Schuld auf dich lädst."
+    ],
+    "id": "c113411c-de9b-4a1f-b53d-c153c42d96d9",
+    "attemptCount": 1,
+    "remoteId": "117794462093343241",
+    "remoteUrl": "https://kirche.social/@christoph/117794462093343241",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:56.735Z",
+    "updatedAt": "2026-12-16T06:00:49.957Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
