@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-17T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Meinungsfreiheit und freie Meinungsäußerung; dieses Recht schließt die Freiheit ein, Meinungen ungehindert anzuhängen sowie über Medien jeder Art und ohne Rücksicht auf Grenzen Informationen und Gedankengut zu suchen, zu empfangen und zu verbreiten. (Allgemeine Erklärung der Menschenrechte, Artikel 19)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Meinungsfreiheit und freie Meinungsäußerung; dieses Recht schließt die Freiheit ein, Meinungen ungehindert anzuhängen sowie über Medien jeder Art und ohne Rücksicht auf Grenzen Informationen und Gedankengut zu suchen, zu empfangen und zu verbreiten. (Allgemeine Erklärung der Menschenrechte, Artikel 19)"
+    ],
+    "id": "7e2be3f6-b26b-434f-a17b-073ee534b7d7",
+    "attemptCount": 1,
+    "remoteId": "17980725657169812",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:25.099Z",
+    "updatedAt": "2026-12-17T11:01:01.820Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-17T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Jeder hat das Recht auf Meinungsfreiheit und freie Meinungsäußerung; dieses Recht schließt die Freiheit ein, Meinungen ungehindert anzuhängen sowie über Medien jeder Art und ohne Rücksicht auf Grenzen Informationen und Gedankengut zu suchen, zu empfangen und zu verbreiten. (Allgemeine Erklärung der Menschenrechte, Artikel 19)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Jeder hat das Recht auf Meinungsfreiheit und freie Meinungsäußerung; dieses Recht schließt die Freiheit ein, Meinungen ungehindert anzuhängen sowie über Medien jeder Art und ohne Rücksicht auf Grenzen Informationen und Gedankengut zu suchen, zu empfangen und zu verbreiten. (Allgemeine Erklärung der Menschenrechte, Artikel 19)"
+    ],
+    "id": "53ca1715-7830-4710-a82d-d550191af6fc",
+    "attemptCount": 1,
+    "remoteId": "117801304995437384",
+    "remoteUrl": "https://kirche.social/@christoph/117801304995437384",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:25.172Z",
+    "updatedAt": "2026-12-17T11:01:04.584Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
