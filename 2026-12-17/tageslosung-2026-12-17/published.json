@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-17T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre."
+    ],
+    "id": "d7db4f24-86f8-4ccc-9942-897f04fda257",
+    "attemptCount": 1,
+    "remoteId": "18447439168181846",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:58.798Z",
+    "updatedAt": "2026-12-17T06:00:54.979Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-17T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre."
+    ],
+    "id": "46224ff9-76a6-4f7c-9adc-060f61988af4",
+    "attemptCount": 1,
+    "remoteId": "117800124839824471",
+    "remoteUrl": "https://kirche.social/@christoph/117800124839824471",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:58.819Z",
+    "updatedAt": "2026-12-17T06:00:56.648Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
