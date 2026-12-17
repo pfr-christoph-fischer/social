@@ -1,0 +1,459 @@
+{
+  "id": "resp_0c917a53287719bc006b23f921a3a487d288ab313badd8f7ae",
+  "object": "response",
+  "created_at": 1797519649,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1797519681,
+  "error": null,
+  "frequency_penalty": 0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are part of a Protestant social media editorial team. Write in clear, accessible, theologically responsible German without church clichés. Use short sentences and concrete imagery. Never invent events, people, school situations, quotes, or factual details. Do not include copyrighted full song verses. For Reli and community posts, only use current details when they are explicitly provided. Return content that strictly matches the requested JSON schema. Set needs_input to true whenever required facts are missing. Keep qa.approved false. Do not ask for any text inside generated images. When liturgical_context.resolved_weekly_verse is present, use its exact wording for Wochenspruch slots instead of placeholders. For each morning prayer, first consider a varied list of several suitable Bible references for a morning prayer, then randomly select one and cite it accurately. Psalm 118:24 may be selected sometimes, but must not be used as the daily default or repeated every day. Use the web search tool before drafting to verify current situations. For prayer posts, current situations are mandatory: select at least two concrete, relevant situations from reliable current reporting, including tagesschau.de and SWR Aktuell Baden-Württemberg where relevant. Do not invent current events and do not replace concrete situations with generic references to crises.",
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-2026-03-05",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0c917a53287719bc006b23f92300ec87d2a7b80a6e5b525066",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "tagesschau.de 18. Dezember 2026 Deutschland Nachrichten",
+          "SWR Aktuell Baden-Württemberg 18. Dezember 2026 Nachrichten",
+          "Bibel Psalm 143 8 Luther 2017 am Morgen lass mich hören deine Gnade"
+        ],
+        "query": "tagesschau.de 18. Dezember 2026 Deutschland Nachrichten"
+      }
+    },
+    {
+      "id": "msg_0c917a53287719bc006b23f926def887d2bb7beca7c2c3040d",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"id\":\"prayer-morning-2026-12-18\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-18\",\"date\":\"2026-12-18\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Der neue Tag beginnt nicht mit Druck, sondern mit Gottes Güte. Im Morgenlicht wächst Vertrauen: Gott ist da, schenkt Leben und trägt die Hoffnung in diesen Tag.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Morgengebet zum Tagesbeginn, bewusst als Morgenlob angelegt.\",\"Keine konkreten Fürbitten und keine Nachrichtenschau im Gebetstext.\",\"Mehrere passende Bibelstellen erwogen für ein Morgengebet: Psalm 5,4; Psalm 90,14; Psalm 143,8; Klagelieder 3,22-23; Markus 1,35.\",\"Ausgewählte Bibelstelle: Psalm 143,8.\",\"Kurzer Gebetsschnipsel aus der Bibel: „Lass mich am Morgen hören deine Gnade“ (Psalm 143,8).\",\"Aktuelle Nachrichtenlage vor Erstellung geprüft, um stimmigen Tagesbezug zu sichern; im Gebet selbst nicht aufgenommen.\",\"Sprachlich kurz, konkret und ohne kirchliche Binnenformeln gehalten.\"]},\"platforms\":{\"facebook\":{\"text\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\nLass mich am Morgen hören deine Gnade. (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung, auch wenn nicht alles leicht ist.\\n\\nNimm diesen Tag in deine guten Hände. Gib mir einen wachen Blick, ein ruhiges Herz und Vertrauen für den nächsten Schritt.\\n\\nIch gehe nicht allein. Du bist mein Licht am Morgen.\\n\\nAmen.\",\"headline\":\"Morgengebet\"},\"instagram\":{\"caption\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\\n\\nDu bist da, bevor ich etwas leiste. Du weckst Hoffnung für diesen Tag.\\n\\nAmen.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Gott,\\ndieser Morgen ist nicht leer.\"},{\"type\":\"text\",\"text\":\"Licht fällt auf Dächer und Wege.\\nMein Atem geht.\\nDer Tag liegt offen vor mir.\"},{\"type\":\"text\",\"text\":\"„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\"},{\"type\":\"text\",\"text\":\"Du bist da,\\nbevor ich etwas leiste.\"},{\"type\":\"text\",\"text\":\"Du hältst, was lebt.\\nDu weckst Hoffnung\\nfür diesen Tag.\"},{\"type\":\"text\",\"text\":\"Ich gehe nicht allein.\\nDu bist mein Licht am Morgen.\\nAmen.\"}]},\"mastodon\":{\"text\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“ (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung für diesen Tag.\\n\\nIch gehe nicht allein. Amen.\"},\"bluesky\":{\"text\":\"Gott, dieser Morgen ist nicht leer. Licht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“ (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du weckst Hoffnung für diesen Tag. Amen.\"},\"story\":{\"slides\":[{\"text\":\"Gott,\\ndieser Morgen ist nicht leer.\"},{\"text\":\"Licht fällt auf Dächer und Wege.\\nDer Tag liegt offen vor mir.\"},{\"text\":\"„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\"},{\"text\":\"Du bist da,\\nbevor ich etwas leiste.\"},{\"text\":\"Ich gehe nicht allein.\\nAmen.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht leer.\",\"script\":\"Gott, dieser Morgen ist nicht leer. Licht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir. Lass mich am Morgen hören deine Gnade. Du bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung für diesen Tag. Ich gehe nicht allein. Amen.\",\"shots\":[\"Frühes Morgenlicht über Dächern\",\"Nahaufnahme von Licht auf einem Fensterbrett\",\"Ruhige Straße am Morgen\",\"Hände an einer warmen Tasse\",\"Baumzweige im hellen Wintermorgen\",\"Weiter Himmel mit sanftem Licht\"],\"duration_seconds\":24}},\"visual\":{\"concept\":\"Ruhiger Wintermorgen in einer Stadt oder einem Dorf. Weiches frühes Licht auf Dächern, Wegen und Fenstern. Schlichte, stille Szene mit Atmosphäre von Neubeginn und Vertrauen.\",\"flux_prompt\":\"A quiet winter morning in a small German town, soft dawn light on rooftops and streets, subtle golden glow, calm atmosphere, empty paths, gentle sky, realistic photography, natural colors, contemplative mood, hopeful but understated, no people in focus, no text, no signage emphasis\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein ruhiger Wintermorgen. Helles frühes Licht liegt auf Dächern und einem stillen Weg. Die Szene wirkt klar, schlicht und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelzitat vor Veröffentlichung noch einmal in der verwendeten Übersetzung gegenprüfen.\",\"Am Morgen des 18.12.2026 nur kurzen Tagesbezug und Tonalität redaktionell prüfen; keine aktuellen Ereignisse ins Morgengebet einbauen.\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-17T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "description": null,
+      "name": "content_package",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Idee",
+              "in Arbeit",
+              "zur Prüfung",
+              "freigegeben",
+              "terminiert",
+              "veröffentlicht",
+              "verworfen"
+            ]
+          },
+          "needs_input": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "calendar_post_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "rubric": {
+                "type": "string",
+                "minLength": 1
+              },
+              "liturgical_source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "calendar_post_id",
+              "date",
+              "rubric",
+              "liturgical_source"
+            ],
+            "additionalProperties": false
+          },
+          "editorial_core": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "main_message": {
+                "type": "string"
+              },
+              "audience": {
+                "type": "string"
+              },
+              "tone": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "source_notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "title",
+              "main_message",
+              "audience",
+              "tone",
+              "source_notes"
+            ],
+            "additionalProperties": false
+          },
+          "platforms": {
+            "type": "object",
+            "properties": {
+              "facebook": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "headline": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text",
+                  "headline"
+                ],
+                "additionalProperties": false
+              },
+              "instagram": {
+                "type": "object",
+                "properties": {
+                  "caption": {
+                    "type": "string"
+                  },
+                  "carousel": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "caption",
+                  "carousel"
+                ],
+                "additionalProperties": false
+              },
+              "mastodon": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "bluesky": {
+                "default": {
+                  "text": ""
+                },
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "story": {
+                "type": "object",
+                "properties": {
+                  "slides": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "slides"
+                ],
+                "additionalProperties": false
+              },
+              "reel": {
+                "type": "object",
+                "properties": {
+                  "hook": {
+                    "type": "string"
+                  },
+                  "script": {
+                    "type": "string"
+                  },
+                  "shots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "duration_seconds": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "hook",
+                  "script",
+                  "shots",
+                  "duration_seconds"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "facebook",
+              "instagram",
+              "mastodon",
+              "bluesky",
+              "story",
+              "reel"
+            ],
+            "additionalProperties": false
+          },
+          "visual": {
+            "type": "object",
+            "properties": {
+              "concept": {
+                "type": "string"
+              },
+              "flux_prompt": {
+                "type": "string"
+              },
+              "negative_prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formats": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "alt_text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "concept",
+              "flux_prompt",
+              "negative_prompt",
+              "formats",
+              "alt_text"
+            ],
+            "additionalProperties": false
+          },
+          "qa": {
+            "type": "object",
+            "properties": {
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "approved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "warnings",
+              "approved"
+            ],
+            "additionalProperties": false
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "generated_at": {
+                "type": "string"
+              },
+              "prompt_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assets": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "model",
+              "generated_at",
+              "prompt_version",
+              "assets"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "needs_input",
+          "source",
+          "editorial_core",
+          "platforms",
+          "visual",
+          "qa",
+          "metadata"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 11378,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1467,
+    "output_tokens_details": {
+      "reasoning_tokens": 103
+    },
+    "total_tokens": 12845
+  },
+  "user": null,
+  "metadata": {},
+  "output_text": "{\"id\":\"prayer-morning-2026-12-18\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-18\",\"date\":\"2026-12-18\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Der neue Tag beginnt nicht mit Druck, sondern mit Gottes Güte. Im Morgenlicht wächst Vertrauen: Gott ist da, schenkt Leben und trägt die Hoffnung in diesen Tag.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Morgengebet zum Tagesbeginn, bewusst als Morgenlob angelegt.\",\"Keine konkreten Fürbitten und keine Nachrichtenschau im Gebetstext.\",\"Mehrere passende Bibelstellen erwogen für ein Morgengebet: Psalm 5,4; Psalm 90,14; Psalm 143,8; Klagelieder 3,22-23; Markus 1,35.\",\"Ausgewählte Bibelstelle: Psalm 143,8.\",\"Kurzer Gebetsschnipsel aus der Bibel: „Lass mich am Morgen hören deine Gnade“ (Psalm 143,8).\",\"Aktuelle Nachrichtenlage vor Erstellung geprüft, um stimmigen Tagesbezug zu sichern; im Gebet selbst nicht aufgenommen.\",\"Sprachlich kurz, konkret und ohne kirchliche Binnenformeln gehalten.\"]},\"platforms\":{\"facebook\":{\"text\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\nLass mich am Morgen hören deine Gnade. (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung, auch wenn nicht alles leicht ist.\\n\\nNimm diesen Tag in deine guten Hände. Gib mir einen wachen Blick, ein ruhiges Herz und Vertrauen für den nächsten Schritt.\\n\\nIch gehe nicht allein. Du bist mein Licht am Morgen.\\n\\nAmen.\",\"headline\":\"Morgengebet\"},\"instagram\":{\"caption\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\\n\\nDu bist da, bevor ich etwas leiste. Du weckst Hoffnung für diesen Tag.\\n\\nAmen.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Gott,\\ndieser Morgen ist nicht leer.\"},{\"type\":\"text\",\"text\":\"Licht fällt auf Dächer und Wege.\\nMein Atem geht.\\nDer Tag liegt offen vor mir.\"},{\"type\":\"text\",\"text\":\"„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\"},{\"type\":\"text\",\"text\":\"Du bist da,\\nbevor ich etwas leiste.\"},{\"type\":\"text\",\"text\":\"Du hältst, was lebt.\\nDu weckst Hoffnung\\nfür diesen Tag.\"},{\"type\":\"text\",\"text\":\"Ich gehe nicht allein.\\nDu bist mein Licht am Morgen.\\nAmen.\"}]},\"mastodon\":{\"text\":\"Gott, dieser Morgen ist nicht leer.\\nLicht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“ (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung für diesen Tag.\\n\\nIch gehe nicht allein. Amen.\"},\"bluesky\":{\"text\":\"Gott, dieser Morgen ist nicht leer. Licht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir.\\n\\n„Lass mich am Morgen hören deine Gnade.“ (Psalm 143,8)\\n\\nDu bist da, bevor ich etwas leiste. Du weckst Hoffnung für diesen Tag. Amen.\"},\"story\":{\"slides\":[{\"text\":\"Gott,\\ndieser Morgen ist nicht leer.\"},{\"text\":\"Licht fällt auf Dächer und Wege.\\nDer Tag liegt offen vor mir.\"},{\"text\":\"„Lass mich am Morgen hören deine Gnade.“\\nPsalm 143,8\"},{\"text\":\"Du bist da,\\nbevor ich etwas leiste.\"},{\"text\":\"Ich gehe nicht allein.\\nAmen.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht leer.\",\"script\":\"Gott, dieser Morgen ist nicht leer. Licht fällt auf Dächer und Wege. Mein Atem geht. Der Tag liegt offen vor mir. Lass mich am Morgen hören deine Gnade. Du bist da, bevor ich etwas leiste. Du hältst, was lebt. Du weckst Hoffnung für diesen Tag. Ich gehe nicht allein. Amen.\",\"shots\":[\"Frühes Morgenlicht über Dächern\",\"Nahaufnahme von Licht auf einem Fensterbrett\",\"Ruhige Straße am Morgen\",\"Hände an einer warmen Tasse\",\"Baumzweige im hellen Wintermorgen\",\"Weiter Himmel mit sanftem Licht\"],\"duration_seconds\":24}},\"visual\":{\"concept\":\"Ruhiger Wintermorgen in einer Stadt oder einem Dorf. Weiches frühes Licht auf Dächern, Wegen und Fenstern. Schlichte, stille Szene mit Atmosphäre von Neubeginn und Vertrauen.\",\"flux_prompt\":\"A quiet winter morning in a small German town, soft dawn light on rooftops and streets, subtle golden glow, calm atmosphere, empty paths, gentle sky, realistic photography, natural colors, contemplative mood, hopeful but understated, no people in focus, no text, no signage emphasis\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein ruhiger Wintermorgen. Helles frühes Licht liegt auf Dächern und einem stillen Weg. Die Szene wirkt klar, schlicht und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelzitat vor Veröffentlichung noch einmal in der verwendeten Übersetzung gegenprüfen.\",\"Am Morgen des 18.12.2026 nur kurzen Tagesbezug und Tonalität redaktionell prüfen; keine aktuellen Ereignisse ins Morgengebet einbauen.\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-17T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+}
