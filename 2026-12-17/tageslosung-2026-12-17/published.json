@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-17T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre."
+    ],
+    "id": "1c9d90f8-6f77-4eb3-b3f5-1c752ea86f23",
+    "attemptCount": 1,
+    "remoteId": "17942945613125769",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:58.846Z",
+    "updatedAt": "2026-12-17T06:01:13.995Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-17",
+    "contentDate": "2026-12-17",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-17T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Wenn ich auch noch so viele meiner Gebote aufschreibe, so werden sie doch geachtet wie eine fremde Lehre."
+    ],
+    "id": "e2c28972-71be-4bf4-929d-63fc3605d830",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4tsjee3t52x",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4tsjee3t52x",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:48:58.863Z",
+    "updatedAt": "2026-12-17T06:01:17.555Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
