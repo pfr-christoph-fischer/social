@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-18",
+    "contentDate": "2026-12-18",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-18T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!"
+    ],
+    "id": "7a5e87f3-14c9-4d07-85b0-f592992d498f",
+    "attemptCount": 1,
+    "remoteId": "18124892651051168",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:01.125Z",
+    "updatedAt": "2026-12-18T06:01:04.115Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-18",
+    "contentDate": "2026-12-18",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-18T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!"
+    ],
+    "id": "bd290139-0fe6-4e5b-875c-c2f311cdee7b",
+    "attemptCount": 1,
+    "remoteId": "117805787999095740",
+    "remoteUrl": "https://kirche.social/@christoph/117805787999095740",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:01.149Z",
+    "updatedAt": "2026-12-18T06:01:09.508Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
