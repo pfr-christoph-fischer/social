@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-18",
+    "contentDate": "2026-12-18",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-18T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!"
+    ],
+    "id": "f261a53c-ff18-4976-be5b-4f0a7c2c1736",
+    "attemptCount": 1,
+    "remoteId": "18158935774534031",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:01.172Z",
+    "updatedAt": "2026-12-18T06:01:24.270Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-18",
+    "contentDate": "2026-12-18",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-18T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Aus der Tiefe rufe ich, HERR, zu dir. Herr, höre meine Stimme!"
+    ],
+    "id": "06a903a2-4b4a-4282-bd4d-cdb7f270b683",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4wcyndysu2o",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4wcyndysu2o",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:01.197Z",
+    "updatedAt": "2026-12-18T06:01:29.794Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
