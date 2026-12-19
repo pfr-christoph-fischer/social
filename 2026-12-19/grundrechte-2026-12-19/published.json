@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-19",
+    "contentDate": "2026-12-19",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-19T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kunst und Wissenschaft, Forschung und Lehre sind frei. (Grundgesetz, Artikel 5 Absatz 3)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Kunst und Wissenschaft, Forschung und Lehre sind frei. (Grundgesetz, Artikel 5 Absatz 3)"
+    ],
+    "id": "d5a25901-ec4c-4d37-9192-0786bc8122ac",
+    "attemptCount": 1,
+    "remoteId": "18138686245786749",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:32.007Z",
+    "updatedAt": "2026-12-19T11:00:47.999Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-19",
+    "contentDate": "2026-12-19",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-19T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Kunst und Wissenschaft, Forschung und Lehre sind frei. (Grundgesetz, Artikel 5 Absatz 3)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Kunst und Wissenschaft, Forschung und Lehre sind frei. (Grundgesetz, Artikel 5 Absatz 3)"
+    ],
+    "id": "a07d2be0-a798-4147-90c6-b0738f15c7e3",
+    "attemptCount": 1,
+    "remoteId": "117812628611264259",
+    "remoteUrl": "https://kirche.social/@christoph/117812628611264259",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:32.076Z",
+    "updatedAt": "2026-12-19T11:00:48.951Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
