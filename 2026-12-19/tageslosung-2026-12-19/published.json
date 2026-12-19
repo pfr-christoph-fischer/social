@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-19",
+    "contentDate": "2026-12-19",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-19T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Dir, HERR, ist niemand gleich; du bist groß, und dein Name ist groß, wie du es mit der Tat beweist.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Dir, HERR, ist niemand gleich; du bist groß, und dein Name ist groß, wie du es mit der Tat beweist."
+    ],
+    "id": "f6c888ba-d333-414c-8860-c051d6450c26",
+    "attemptCount": 1,
+    "remoteId": "18115074487917686",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:03.505Z",
+    "updatedAt": "2026-12-19T06:01:22.583Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-19",
+    "contentDate": "2026-12-19",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-19T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Dir, HERR, ist niemand gleich; du bist groß, und dein Name ist groß, wie du es mit der Tat beweist.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Dir, HERR, ist niemand gleich; du bist groß, und dein Name ist groß, wie du es mit der Tat beweist."
+    ],
+    "id": "579bfb6b-04a3-4a44-98f6-091326bff51e",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n4ythgepd42w",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n4ythgepd42w",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:03.523Z",
+    "updatedAt": "2026-12-19T06:01:25.082Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
