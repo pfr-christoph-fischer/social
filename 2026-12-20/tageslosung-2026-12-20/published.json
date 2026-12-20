@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-20",
+    "contentDate": "2026-12-20",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-20T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Dennoch soll die Stadt Gottes fein lustig bleiben mit ihren Brünnlein, da die heiligen Wohnungen des Höchsten sind. Gott ist bei ihr drinnen, darum wird sie fest bleiben.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Dennoch soll die Stadt Gottes fein lustig bleiben mit ihren Brünnlein, da die heiligen Wohnungen des Höchsten sind. Gott ist bei ihr drinnen, darum wird sie fest bleiben."
+    ],
+    "id": "bf340109-e0b7-41ac-b3cd-e372616e9b8c",
+    "attemptCount": 1,
+    "remoteId": "17933989311440401",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:05.642Z",
+    "updatedAt": "2026-12-20T06:00:46.408Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-20",
+    "contentDate": "2026-12-20",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-20T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Dennoch soll die Stadt Gottes fein lustig bleiben mit ihren Brünnlein, da die heiligen Wohnungen des Höchsten sind. Gott ist bei ihr drinnen, darum wird sie fest bleiben.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Dennoch soll die Stadt Gottes fein lustig bleiben mit ihren Brünnlein, da die heiligen Wohnungen des Höchsten sind. Gott ist bei ihr drinnen, darum wird sie fest bleiben."
+    ],
+    "id": "8bb28989-b5f1-46dd-b02b-4da235705374",
+    "attemptCount": 1,
+    "remoteId": "117817111179401383",
+    "remoteUrl": "https://kirche.social/@christoph/117817111179401383",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:05.660Z",
+    "updatedAt": "2026-12-20T06:00:47.511Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
