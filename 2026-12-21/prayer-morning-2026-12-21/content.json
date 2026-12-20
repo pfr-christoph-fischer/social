@@ -1,0 +1,111 @@
+{
+  "id": "prayer-morning-2026-12-21",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "prayer-morning-2026-12-21",
+    "date": "2026-12-21",
+    "rubric": "Morgengebet",
+    "liturgical_source": ""
+  },
+  "editorial_core": {
+    "title": "Morgengebet",
+    "main_message": "Den neuen Tag als Morgenlob beginnen: sich auf Gott ausrichten, Gottes Gegenwart und Güte wahrnehmen und aus christlicher Hoffnung in den Tag gehen.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "lobend",
+      "hoffnungsvoll",
+      "zugewandt"
+    ],
+    "source_notes": [
+      "Mehrere passende Bibelstellen erwogen: Psalm 5,4; Psalm 143,8; Klagelieder 3,22-23; daraus für diesen Morgen Klagelieder 3,22-23 ausgewählt.",
+      "Kurzer Gebetsschnipsel aus einem biblischen Text aufgenommen: 'Deine Güte ist jeden Morgen neu' in Anlehnung an Klagelieder 3,22-23.",
+      "Keine Nachrichtenschau und keine konkreten Fürbitten, entsprechend der Rubrik Morgengebet.",
+      "Tagesbezug offen gehalten, damit der Beitrag am Morgen der Veröffentlichung redaktionell kurz gegengeprüft werden kann."
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "Morgengebet\n\nGott, du Atem des Morgens,\ndu bist schon da, bevor ich Worte finde.\nDas erste Licht fällt auf Häuser, Bäume und Wege.\nUnd auch auf mein Leben.\n\nIch danke dir für diesen neuen Tag.\nFür alles, was heute wachsen darf.\nFür das, was noch unfertig ist.\nFür das, was ich mit leeren Händen beginne.\n\nDeine Güte ist jeden Morgen neu.\nDarauf will ich mich heute verlassen.\nWenn ich mich freue, bleib bei mir.\nWenn ich unsicher bin, trag mich.\nWenn ich anderen begegne, gib mir einen wachen Blick und ein freundliches Herz.\n\nIch nehme diesen Tag aus deiner Hand.\nDu bist treu.\nDu gehst mit.\nAmen.\n\nBiblischer Leitgedanke: Klagelieder 3,22-23.",
+      "headline": "Morgengebet: Deine Güte ist jeden Morgen neu"
+    },
+    "instagram": {
+      "caption": "Morgengebet\n\nGott, du Atem des Morgens,\ndu bist schon da, bevor ich Worte finde.\nIch danke dir für diesen neuen Tag.\nDeine Güte ist jeden Morgen neu.\nDarauf will ich mich verlassen.\n\nIch nehme diesen Tag aus deiner Hand.\nDu gehst mit.\nAmen.\n\nBiblischer Leitgedanke: Klagelieder 3,22-23.",
+      "carousel": [
+        {
+          "type": "image",
+          "text": "Gott, du Atem des Morgens, du bist schon da, bevor ich Worte finde."
+        },
+        {
+          "type": "image",
+          "text": "Ich danke dir für diesen neuen Tag. Für alles, was heute wachsen darf."
+        },
+        {
+          "type": "image",
+          "text": "Deine Güte ist jeden Morgen neu. Darauf will ich mich heute verlassen."
+        },
+        {
+          "type": "image",
+          "text": "Ich nehme diesen Tag aus deiner Hand. Du bist treu. Du gehst mit. Amen."
+        }
+      ]
+    },
+    "mastodon": {
+      "text": "Morgengebet\n\nGott, du Atem des Morgens,\ndu bist schon da, bevor ich Worte finde.\nIch danke dir für diesen neuen Tag.\nDeine Güte ist jeden Morgen neu.\nDarauf will ich mich heute verlassen.\n\nIch nehme diesen Tag aus deiner Hand.\nDu gehst mit.\nAmen.\n\nKlagelieder 3,22-23"
+    },
+    "bluesky": {
+      "text": "Morgengebet\n\nGott, du Atem des Morgens, du bist schon da, bevor ich Worte finde. Ich danke dir für diesen neuen Tag. Deine Güte ist jeden Morgen neu. Darauf will ich mich verlassen. Ich nehme diesen Tag aus deiner Hand. Du gehst mit. Amen.\n\nKlagelieder 3,22-23"
+    },
+    "story": {
+      "slides": [
+        {
+          "text": "Morgengebet\n\nGott, du Atem des Morgens,\ndu bist schon da, bevor ich Worte finde."
+        },
+        {
+          "text": "Ich danke dir für diesen neuen Tag.\nFür alles, was heute wachsen darf."
+        },
+        {
+          "text": "Deine Güte ist jeden Morgen neu.\nDarauf will ich mich heute verlassen."
+        },
+        {
+          "text": "Ich nehme diesen Tag aus deiner Hand.\nDu gehst mit.\nAmen."
+        }
+      ]
+    },
+    "reel": {
+      "hook": "Ein kurzes Morgengebet für den Start in den Tag.",
+      "script": "Gott, du Atem des Morgens, du bist schon da, bevor ich Worte finde. Ich danke dir für diesen neuen Tag. Deine Güte ist jeden Morgen neu. Darauf will ich mich heute verlassen. Ich nehme diesen Tag aus deiner Hand. Du gehst mit. Amen.",
+      "shots": [
+        "Frühes Morgenlicht an einem Fenster.",
+        "Tau auf Blättern oder Gras.",
+        "Eine ruhige Hand an einer Tasse auf dem Tisch.",
+        "Ein Weg im weichen Morgenlicht."
+      ],
+      "duration_seconds": 21
+    }
+  },
+  "visual": {
+    "concept": "Ruhige Morgenszene mit erstem Licht, natürlichen Farben und einem stillen, hoffnungsvollen Eindruck. Keine Menschen im Vordergrund nötig; der Fokus liegt auf Licht, Luft und einem beginnenden Tag.",
+    "flux_prompt": "A quiet early morning scene with soft dawn light over a simple path, trees and grass with dew, natural muted colors, gentle atmosphere, subtle sense of hope and stillness, realistic photography, soft shadows, clean composition, no typography, no signage",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": "Sanftes Morgenlicht fällt auf einen schmalen Weg, feuchtes Gras und einige Bäume. Die Szene wirkt still, klar und hoffnungsvoll."
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval",
+      "Websuche wurde angestoßen, lieferte aber keine Treffer; Bibelstellenangabe vor Veröffentlichung redaktionell kurz gegenprüfen."
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "gpt-5.4-2026-03-05",
+    "generated_at": "2026-12-20T15:01:01.108Z",
+    "prompt_version": "1.1",
+    "assets": []
+  }
+}
