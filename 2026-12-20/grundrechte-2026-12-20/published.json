@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-20",
+    "contentDate": "2026-12-20",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-20T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Menschen haben das Recht, sich friedlich zu versammeln und zu Vereinigungen zusammenzuschließen. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 1)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Alle Menschen haben das Recht, sich friedlich zu versammeln und zu Vereinigungen zusammenzuschließen. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 1)"
+    ],
+    "id": "809ba561-c7aa-4fb2-b6b1-158a8a05df0e",
+    "attemptCount": 1,
+    "remoteId": "18023249129745192",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:35.074Z",
+    "updatedAt": "2026-12-20T11:01:02.122Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-20",
+    "contentDate": "2026-12-20",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-20T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Menschen haben das Recht, sich friedlich zu versammeln und zu Vereinigungen zusammenzuschließen. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Alle Menschen haben das Recht, sich friedlich zu versammeln und zu Vereinigungen zusammenzuschließen. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 1)"
+    ],
+    "id": "e865de25-53b0-4c53-94f3-315b51363761",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n53uoaisgx22",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n53uoaisgx22",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:35.145Z",
+    "updatedAt": "2026-12-20T11:01:06.375Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
