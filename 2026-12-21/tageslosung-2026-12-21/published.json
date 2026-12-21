@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-21",
+    "contentDate": "2026-12-21",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-21T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du führst, Herr, meine Sache und erlöst mein Leben.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Du führst, Herr, meine Sache und erlöst mein Leben."
+    ],
+    "id": "9818bcf8-4a15-4e9a-ab70-24812d956dce",
+    "attemptCount": 1,
+    "remoteId": "18164733319502778",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:07.831Z",
+    "updatedAt": "2026-12-21T06:00:48.352Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-21",
+    "contentDate": "2026-12-21",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-21T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Du führst, Herr, meine Sache und erlöst mein Leben.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Du führst, Herr, meine Sache und erlöst mein Leben."
+    ],
+    "id": "da8d0add-329a-494d-a33b-0f2c9a0b6aa2",
+    "attemptCount": 1,
+    "remoteId": "117822773626825895",
+    "remoteUrl": "https://kirche.social/@christoph/117822773626825895",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:07.854Z",
+    "updatedAt": "2026-12-21T06:00:49.651Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
