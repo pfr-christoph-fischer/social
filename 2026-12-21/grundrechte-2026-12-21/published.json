@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-21",
+    "contentDate": "2026-12-21",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-21T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf gezwungen werden, einer Vereinigung anzugehören. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 2)",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Niemand darf gezwungen werden, einer Vereinigung anzugehören. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 2)"
+    ],
+    "id": "5de6aa41-f72c-46e3-9d56-c4d37d7fdbc6",
+    "attemptCount": 1,
+    "remoteId": "18161060662524639",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:38.374Z",
+    "updatedAt": "2026-12-21T11:01:18.328Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-21",
+    "contentDate": "2026-12-21",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-21T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Niemand darf gezwungen werden, einer Vereinigung anzugehören. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 2)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Niemand darf gezwungen werden, einer Vereinigung anzugehören. (Allgemeine Erklärung der Menschenrechte, Artikel 20 Absatz 2)"
+    ],
+    "id": "b0d7220f-eab1-468a-8a08-7ada1dfbf5f4",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n56f5msx7a2o",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n56f5msx7a2o",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:38.437Z",
+    "updatedAt": "2026-12-21T11:01:22.024Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
