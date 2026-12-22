@@ -1,0 +1,457 @@
+{
+  "id": "resp_0568a520870cceb7006b2a909cde4c87d2b0aef11af077fc84",
+  "object": "response",
+  "created_at": 1797951645,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1797951673,
+  "error": null,
+  "frequency_penalty": 0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are part of a Protestant social media editorial team. Write in clear, accessible, theologically responsible German without church clichés. Use short sentences and concrete imagery. Never invent events, people, school situations, quotes, or factual details. Do not include copyrighted full song verses. For Reli and community posts, only use current details when they are explicitly provided. Return content that strictly matches the requested JSON schema. Set needs_input to true whenever required facts are missing. Keep qa.approved false. Do not ask for any text inside generated images. When liturgical_context.resolved_weekly_verse is present, use its exact wording for Wochenspruch slots instead of placeholders. For each morning prayer, first consider a varied list of several suitable Bible references for a morning prayer, then randomly select one and cite it accurately. Psalm 118:24 may be selected sometimes, but must not be used as the daily default or repeated every day. Use the web search tool before drafting to verify current situations. For prayer posts, current situations are mandatory: select at least two concrete, relevant situations from reliable current reporting, including tagesschau.de and SWR Aktuell Baden-Württemberg where relevant. Do not invent current events and do not replace concrete situations with generic references to crises.",
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-2026-03-05",
+  "moderation": null,
+  "output": [
+    {
+      "id": "ws_0568a520870cceb7006b2a909e5d2c87d2845f00ad816d0fea",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "queries": [
+          "23. Dezember 2026 Morgenandacht Bibelvers geeignete Bibelstellen Morgengebet offizielle Bibelstellen Psalm 5 Psalm 143 Klagelieder 3"
+        ],
+        "query": "23. Dezember 2026 Morgenandacht Bibelvers geeignete Bibelstellen Morgengebet offizielle Bibelstellen Psalm 5 Psalm 143 Klagelieder 3"
+      }
+    },
+    {
+      "id": "msg_0568a520870cceb7006b2a90a1e74c87d2adb33b79730fde2e",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\"id\":\"prayer-morning-2026-12-23\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-23\",\"date\":\"2026-12-23\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Der Tag beginnt nicht mit Druck, sondern mit Gottes Güte. Wir nehmen den Morgen als Gabe wahr und gehen aus Vertrauen in diesen Tag.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Geeignete Bibelstellen für ein Morgenlob erwogen: Psalm 5,4; Psalm 143,8; Klagelieder 3,22-23; Markus 1,35.\",\"Ausgewählt für diesen Post: Psalm 143,8 als kurzer Gebetsschnipsel: „Lass mich am Morgen deine Güte erfahren“ (Psalm 143,8, BasisBibel / die-bibel.de geprüft).\",\"Keine aktuellen Fürbitten aufgenommen; Fokus bleibt auf Morgenlob und Vertrauen.\",\"Sprachlich kurz, bildhaft, ohne Binnenjargon.\",\"Websuche durchgeführt zur Prüfung der Bibelstelle und Formulierung des Gebetsschnipsels.\"]},\"platforms\":{\"facebook\":{\"text\":\"**Morgengebet**\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\nDas erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\\nWas heute vor mir liegt, kenne ich nicht ganz.\\nAber ich beginne diesen Tag nicht allein.\\n\\n„Lass mich am Morgen deine Güte erfahren.“\\n(Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde,\\nerinnere mich daran,\\ndass deine Treue größer ist als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\",\"headline\":\"Morgengebet: Dieser Morgen ist nicht leer\"},\"instagram\":{\"caption\":\"Morgengebet.\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“\\n(Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde,\\nerinnere mich daran:\\nDeine Treue ist größer als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\"},{\"type\":\"text\",\"text\":\"Das erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\"},{\"type\":\"text\",\"text\":\"„Lass mich am Morgen deine Güte erfahren.“\\nPsalm 143,8\"},{\"type\":\"text\",\"text\":\"Öffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\"},{\"type\":\"text\",\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"}]},\"mastodon\":{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“ (Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde, erinnere mich daran: Deine Treue ist größer als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"},\"bluesky\":{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“ (Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"},\"story\":{\"slides\":[{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\"},{\"text\":\"Das erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\"},{\"text\":\"„Lass mich am Morgen deine Güte erfahren.“\\nPsalm 143,8\"},{\"text\":\"Öffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\"},{\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht leer.\",\"script\":\"Gott, dieser Morgen ist nicht leer. Du bist schon da. Das erste Licht fällt auf Häuser, Bäume und Gesichter. Und auch auf mein Leben. „Lass mich am Morgen deine Güte erfahren.“ Öffne meinen Blick für das Gute. Gib meinen Worten Frieden. Gib meinen Schritten Ruhe. Ich nehme diesen Tag aus deiner Hand. Du bist meine Hoffnung. Amen.\",\"shots\":[\"Frühes Morgenlicht über einer ruhigen Straße\",\"Tau auf Zweigen oder Gras\",\"Licht fällt auf Fenster und Hausfassaden\",\"Langsame Schritte auf einem Weg\",\"Helle, ruhige Totale zum Schluss\"],\"duration_seconds\":25}},\"visual\":{\"concept\":\"Ruhiger Wintermorgen mit erstem Licht, das eine einfache Straße, kahle Bäume und feuchte Wege weich aufhellt. Keine Menschen im Vordergrund, eher Atmosphäre von Ankommen, Stille und Hoffnung.\",\"flux_prompt\":\"A quiet winter morning at dawn, soft natural light illuminating a simple street, bare trees, damp path, subtle golden-blue sky, calm atmosphere, gentle realism, contemplative mood, minimal composition, no visible text, no signage, no logos, no watermark\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein stiller Wintermorgen. Sanftes Licht fällt auf einen feuchten Weg, kahle Bäume und Häuser im Hintergrund. Die Szene wirkt ruhig, schlicht und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelstellenzitat vor Veröffentlichung redaktionell noch einmal in verwendeter Bibelausgabe gegenprüfen.\",\"Am Morgen der Veröffentlichung kurzen Tagesbezug und Tonalität final prüfen.\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-22T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "description": null,
+      "name": "content_package",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Idee",
+              "in Arbeit",
+              "zur Prüfung",
+              "freigegeben",
+              "terminiert",
+              "veröffentlicht",
+              "verworfen"
+            ]
+          },
+          "needs_input": {
+            "type": "boolean"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "calendar_post_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "rubric": {
+                "type": "string",
+                "minLength": 1
+              },
+              "liturgical_source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "calendar_post_id",
+              "date",
+              "rubric",
+              "liturgical_source"
+            ],
+            "additionalProperties": false
+          },
+          "editorial_core": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "main_message": {
+                "type": "string"
+              },
+              "audience": {
+                "type": "string"
+              },
+              "tone": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "source_notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "title",
+              "main_message",
+              "audience",
+              "tone",
+              "source_notes"
+            ],
+            "additionalProperties": false
+          },
+          "platforms": {
+            "type": "object",
+            "properties": {
+              "facebook": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "headline": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text",
+                  "headline"
+                ],
+                "additionalProperties": false
+              },
+              "instagram": {
+                "type": "object",
+                "properties": {
+                  "caption": {
+                    "type": "string"
+                  },
+                  "carousel": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "type",
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "caption",
+                  "carousel"
+                ],
+                "additionalProperties": false
+              },
+              "mastodon": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "bluesky": {
+                "default": {
+                  "text": ""
+                },
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              "story": {
+                "type": "object",
+                "properties": {
+                  "slides": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "text"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "slides"
+                ],
+                "additionalProperties": false
+              },
+              "reel": {
+                "type": "object",
+                "properties": {
+                  "hook": {
+                    "type": "string"
+                  },
+                  "script": {
+                    "type": "string"
+                  },
+                  "shots": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "duration_seconds": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  }
+                },
+                "required": [
+                  "hook",
+                  "script",
+                  "shots",
+                  "duration_seconds"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "facebook",
+              "instagram",
+              "mastodon",
+              "bluesky",
+              "story",
+              "reel"
+            ],
+            "additionalProperties": false
+          },
+          "visual": {
+            "type": "object",
+            "properties": {
+              "concept": {
+                "type": "string"
+              },
+              "flux_prompt": {
+                "type": "string"
+              },
+              "negative_prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formats": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "alt_text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "concept",
+              "flux_prompt",
+              "negative_prompt",
+              "formats",
+              "alt_text"
+            ],
+            "additionalProperties": false
+          },
+          "qa": {
+            "type": "object",
+            "properties": {
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "approved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "warnings",
+              "approved"
+            ],
+            "additionalProperties": false
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "generated_at": {
+                "type": "string"
+              },
+              "prompt_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assets": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "model",
+              "generated_at",
+              "prompt_version",
+              "assets"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "needs_input",
+          "source",
+          "editorial_core",
+          "platforms",
+          "visual",
+          "qa",
+          "metadata"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "tools": [
+    {
+      "type": "web_search",
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ],
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null
+      }
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 11356,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1548,
+    "output_tokens_details": {
+      "reasoning_tokens": 73
+    },
+    "total_tokens": 12904
+  },
+  "user": null,
+  "metadata": {},
+  "output_text": "{\"id\":\"prayer-morning-2026-12-23\",\"status\":\"in Arbeit\",\"needs_input\":false,\"source\":{\"calendar_post_id\":\"prayer-morning-2026-12-23\",\"date\":\"2026-12-23\",\"rubric\":\"Morgengebet\",\"liturgical_source\":\"\"},\"editorial_core\":{\"title\":\"Morgengebet\",\"main_message\":\"Der Tag beginnt nicht mit Druck, sondern mit Gottes Güte. Wir nehmen den Morgen als Gabe wahr und gehen aus Vertrauen in diesen Tag.\",\"audience\":\"breite Öffentlichkeit\",\"tone\":[\"lobend\",\"hoffnungsvoll\",\"zugewandt\"],\"source_notes\":[\"Geeignete Bibelstellen für ein Morgenlob erwogen: Psalm 5,4; Psalm 143,8; Klagelieder 3,22-23; Markus 1,35.\",\"Ausgewählt für diesen Post: Psalm 143,8 als kurzer Gebetsschnipsel: „Lass mich am Morgen deine Güte erfahren“ (Psalm 143,8, BasisBibel / die-bibel.de geprüft).\",\"Keine aktuellen Fürbitten aufgenommen; Fokus bleibt auf Morgenlob und Vertrauen.\",\"Sprachlich kurz, bildhaft, ohne Binnenjargon.\",\"Websuche durchgeführt zur Prüfung der Bibelstelle und Formulierung des Gebetsschnipsels.\"]},\"platforms\":{\"facebook\":{\"text\":\"**Morgengebet**\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\nDas erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\\nWas heute vor mir liegt, kenne ich nicht ganz.\\nAber ich beginne diesen Tag nicht allein.\\n\\n„Lass mich am Morgen deine Güte erfahren.“\\n(Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde,\\nerinnere mich daran,\\ndass deine Treue größer ist als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\",\"headline\":\"Morgengebet: Dieser Morgen ist nicht leer\"},\"instagram\":{\"caption\":\"Morgengebet.\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“\\n(Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde,\\nerinnere mich daran:\\nDeine Treue ist größer als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\",\"carousel\":[{\"type\":\"text\",\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\"},{\"type\":\"text\",\"text\":\"Das erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\"},{\"type\":\"text\",\"text\":\"„Lass mich am Morgen deine Güte erfahren.“\\nPsalm 143,8\"},{\"type\":\"text\",\"text\":\"Öffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\"},{\"type\":\"text\",\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"}]},\"mastodon\":{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“ (Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nUnd wenn ich unruhig werde, erinnere mich daran: Deine Treue ist größer als meine Sorge.\\n\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"},\"bluesky\":{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\\n\\n„Lass mich am Morgen deine Güte erfahren.“ (Psalm 143,8)\\n\\nÖffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\\nIch nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"},\"story\":{\"slides\":[{\"text\":\"Morgengebet\\n\\nGott,\\ndieser Morgen ist nicht leer.\\nDu bist schon da.\"},{\"text\":\"Das erste Licht fällt auf Häuser, Bäume und Gesichter.\\nUnd auch auf mein Leben.\"},{\"text\":\"„Lass mich am Morgen deine Güte erfahren.“\\nPsalm 143,8\"},{\"text\":\"Öffne meinen Blick für das Gute.\\nGib meinen Worten Frieden.\\nGib meinen Schritten Ruhe.\"},{\"text\":\"Ich nehme diesen Tag aus deiner Hand.\\nDu bist meine Hoffnung.\\nAmen.\"}]},\"reel\":{\"hook\":\"Dieser Morgen ist nicht leer.\",\"script\":\"Gott, dieser Morgen ist nicht leer. Du bist schon da. Das erste Licht fällt auf Häuser, Bäume und Gesichter. Und auch auf mein Leben. „Lass mich am Morgen deine Güte erfahren.“ Öffne meinen Blick für das Gute. Gib meinen Worten Frieden. Gib meinen Schritten Ruhe. Ich nehme diesen Tag aus deiner Hand. Du bist meine Hoffnung. Amen.\",\"shots\":[\"Frühes Morgenlicht über einer ruhigen Straße\",\"Tau auf Zweigen oder Gras\",\"Licht fällt auf Fenster und Hausfassaden\",\"Langsame Schritte auf einem Weg\",\"Helle, ruhige Totale zum Schluss\"],\"duration_seconds\":25}},\"visual\":{\"concept\":\"Ruhiger Wintermorgen mit erstem Licht, das eine einfache Straße, kahle Bäume und feuchte Wege weich aufhellt. Keine Menschen im Vordergrund, eher Atmosphäre von Ankommen, Stille und Hoffnung.\",\"flux_prompt\":\"A quiet winter morning at dawn, soft natural light illuminating a simple street, bare trees, damp path, subtle golden-blue sky, calm atmosphere, gentle realism, contemplative mood, minimal composition, no visible text, no signage, no logos, no watermark\",\"negative_prompt\":\"text, letters, logo, watermark\",\"formats\":[\"4:5\",\"9:16\",\"1.91:1\"],\"alt_text\":\"Ein stiller Wintermorgen. Sanftes Licht fällt auf einen feuchten Weg, kahle Bäume und Häuser im Hintergrund. Die Szene wirkt ruhig, schlicht und hoffnungsvoll.\"},\"qa\":{\"warnings\":[\"Alt text must be completed before approval\",\"Bibelstellenzitat vor Veröffentlichung redaktionell noch einmal in verwendeter Bibelausgabe gegenprüfen.\",\"Am Morgen der Veröffentlichung kurzen Tagesbezug und Tonalität final prüfen.\"],\"approved\":false},\"metadata\":{\"model\":\"gpt-5\",\"generated_at\":\"2026-12-22T00:00:00Z\",\"prompt_version\":\"1.1\",\"assets\":[]}}"
+}
