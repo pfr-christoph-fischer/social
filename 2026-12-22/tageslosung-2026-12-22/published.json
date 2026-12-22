@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-22T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der HERR mehre euch, euch und eure Kinder!",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Der HERR mehre euch, euch und eure Kinder!"
+    ],
+    "id": "7fcf41bc-6edd-44e8-8d74-09c289873f7a",
+    "attemptCount": 1,
+    "remoteId": "17979794892178903",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:10.297Z",
+    "updatedAt": "2026-12-22T06:01:16.449Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-22T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der HERR mehre euch, euch und eure Kinder!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Der HERR mehre euch, euch und eure Kinder!"
+    ],
+    "id": "250145e6-a764-470e-9128-f73aa10066cd",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n5aetynnjx2l",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n5aetynnjx2l",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:10.330Z",
+    "updatedAt": "2026-12-22T06:01:18.601Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
