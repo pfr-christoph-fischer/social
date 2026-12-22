@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-22T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der HERR mehre euch, euch und eure Kinder!",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Der HERR mehre euch, euch und eure Kinder!"
+    ],
+    "id": "7dd9c183-7d9b-4dd4-aeff-c76c124574d5",
+    "attemptCount": 1,
+    "remoteId": "18065805032806094",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:10.233Z",
+    "updatedAt": "2026-12-22T06:01:03.444Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-22T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Der HERR mehre euch, euch und eure Kinder!",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Der HERR mehre euch, euch und eure Kinder!"
+    ],
+    "id": "89feb1bf-16bb-42b3-af47-ce782c538a78",
+    "attemptCount": 1,
+    "remoteId": "117828436919974726",
+    "remoteUrl": "https://kirche.social/@christoph/117828436919974726",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:10.270Z",
+    "updatedAt": "2026-12-22T06:01:04.597Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
