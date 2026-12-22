@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-22T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln. (Grundgesetz, Artikel 8 Absatz 1)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln. (Grundgesetz, Artikel 8 Absatz 1)"
+    ],
+    "id": "42cc1620-90ec-4a10-a458-c2943be619e4",
+    "attemptCount": 1,
+    "remoteId": "18199875685392124",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:41.196Z",
+    "updatedAt": "2026-12-22T11:01:05.263Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-22",
+    "contentDate": "2026-12-22",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-22T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln. (Grundgesetz, Artikel 8 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln. (Grundgesetz, Artikel 8 Absatz 1)"
+    ],
+    "id": "b723805b-dc78-453e-ba75-0aa13089b47c",
+    "attemptCount": 1,
+    "remoteId": "117829616708145626",
+    "remoteUrl": "https://kirche.social/@christoph/117829616708145626",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:41.274Z",
+    "updatedAt": "2026-12-22T11:01:06.781Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
