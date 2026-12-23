@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-23T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau."
+    ],
+    "id": "528f9c90-2282-4306-939d-7c755dfa7f5f",
+    "attemptCount": 1,
+    "remoteId": "18401575000226926",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:12.400Z",
+    "updatedAt": "2026-12-23T06:01:13.054Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-23T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau."
+    ],
+    "id": "f751bae4-d6d3-4c0e-aa5e-39a870272e4e",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n5cvcswgvc2n",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n5cvcswgvc2n",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:12.420Z",
+    "updatedAt": "2026-12-23T06:01:15.293Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
