@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-23T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau."
+    ],
+    "id": "81eede50-65a3-44c4-9d7e-a518be4a777e",
+    "attemptCount": 1,
+    "remoteId": "18188759254387464",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:12.344Z",
+    "updatedAt": "2026-12-23T06:00:52.043Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-23T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Gott schuf den Menschen zu seinem Bilde, zum Bilde Gottes schuf er ihn und schuf sie als Mann und Frau."
+    ],
+    "id": "bec2de8c-c760-417b-9bb9-7517b12f8a28",
+    "attemptCount": 1,
+    "remoteId": "117834098489022901",
+    "remoteUrl": "https://kirche.social/@christoph/117834098489022901",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:12.379Z",
+    "updatedAt": "2026-12-23T06:00:53.296Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
