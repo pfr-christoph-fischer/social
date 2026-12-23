@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-23T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden. (Grundgesetz, Artikel 9 Absatz 1)",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden. (Grundgesetz, Artikel 9 Absatz 1)"
+    ],
+    "id": "7f4504e4-aaf3-4984-96f6-67199a221955",
+    "attemptCount": 1,
+    "remoteId": "17961703452313800",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:44.654Z",
+    "updatedAt": "2026-12-23T11:00:44.346Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "grundrechte-2026-12-23",
+    "contentDate": "2026-12-23",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-23T11:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden. (Grundgesetz, Artikel 9 Absatz 1)",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden. (Grundgesetz, Artikel 9 Absatz 1)"
+    ],
+    "id": "4131af73-0f8d-41a1-9ff6-6cf54dd1b1c1",
+    "attemptCount": 1,
+    "remoteId": "117835277612618395",
+    "remoteUrl": "https://kirche.social/@christoph/117835277612618395",
+    "lastError": null,
+    "createdAt": "2026-08-26T15:43:44.715Z",
+    "updatedAt": "2026-12-23T11:00:45.288Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
