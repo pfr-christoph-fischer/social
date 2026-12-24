@@ -27,5 +27,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-24",
+    "contentDate": "2026-12-24",
+    "platform": "instagram",
+    "format": "story",
+    "scheduledAt": "2026-12-24T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas.",
+    "assets": [
+      "render-instagram-story-01.jpg"
+    ],
+    "altTexts": [
+      "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas."
+    ],
+    "id": "665f01fd-00b5-4c84-976a-6be4bebc8f0d",
+    "attemptCount": 1,
+    "remoteId": "17921361891516517",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:14.506Z",
+    "updatedAt": "2026-12-24T06:01:07.349Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "STORIES",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-24",
+    "contentDate": "2026-12-24",
+    "platform": "mastodon",
+    "format": "default",
+    "scheduledAt": "2026-12-24T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas."
+    ],
+    "id": "4c553c4b-5d14-4b0f-8268-85e91cf7505c",
+    "attemptCount": 1,
+    "remoteId": "117839761930265561",
+    "remoteUrl": "https://kirche.social/@christoph/117839761930265561",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:14.524Z",
+    "updatedAt": "2026-12-24T06:01:10.683Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
