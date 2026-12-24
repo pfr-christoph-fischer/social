@@ -85,5 +85,62 @@
       "status": 200
     },
     "retryHistory": []
+  },
+  {
+    "postId": "kirchenjahr-2026-12-24-chrn",
+    "contentDate": "2026-12-24",
+    "platform": "threads",
+    "format": "square",
+    "scheduledAt": "2026-12-24T08:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Christnacht\n\nTitel: Der Sohn Davids\n\nWochenspruch: „Fürchtet euch nicht! Siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird; denn euch ist heute der Heiland geboren, welcher ist Christus, der Herr, in der Stadt Davids.“ (Lk 2,10b.11)\n\nPsalm: Ps 96,1-3.7-13\n\nAltes Testament: ...",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "Christnacht"
+    ],
+    "id": "f2ddddd9-fb26-4fe1-b7a9-938454bd6409",
+    "attemptCount": 1,
+    "remoteId": "18087015674561011",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-15T16:59:17.146Z",
+    "updatedAt": "2026-12-24T08:00:57.845Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "kirchenjahr-2026-12-24-chrn",
+    "contentDate": "2026-12-24",
+    "platform": "bluesky",
+    "format": "square",
+    "scheduledAt": "2026-12-24T08:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "Christnacht\n\nTitel: Der Sohn Davids\n\nWochenspruch: „Fürchtet euch nicht! Siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird; denn euch ist heute der Heiland geboren, welcher ist Christus, der Herr, in der Stadt Davids.“ (Lk 2,10b.11)\n\nPsalm: Ps 96,1-3.7-13\n\nAltes Testament: ...",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "Christnacht"
+    ],
+    "id": "ea686c5d-243c-49a5-96e9-8944a36bdaf4",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n5fmhtuyta2i",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n5fmhtuyta2i",
+    "lastError": null,
+    "createdAt": "2026-08-15T16:59:17.183Z",
+    "updatedAt": "2026-12-24T08:00:59.528Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
