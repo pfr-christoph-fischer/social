@@ -84,5 +84,62 @@
       "mediaCount": 1
     },
     "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-24",
+    "contentDate": "2026-12-24",
+    "platform": "threads",
+    "format": "default",
+    "scheduledAt": "2026-12-24T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas.",
+    "assets": [
+      "render-square-01.jpg"
+    ],
+    "altTexts": [
+      "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas."
+    ],
+    "id": "cf3b2a56-64f1-49b0-b7e1-7ff6b059a1e1",
+    "attemptCount": 1,
+    "remoteId": "18011230601793880",
+    "remoteUrl": null,
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:14.546Z",
+    "updatedAt": "2026-12-24T06:01:28.667Z",
+    "responseMetadata": {
+      "mediaCount": 1,
+      "mediaType": "IMAGE",
+      "status": 200
+    },
+    "retryHistory": []
+  },
+  {
+    "postId": "tageslosung-2026-12-24",
+    "contentDate": "2026-12-24",
+    "platform": "bluesky",
+    "format": "default",
+    "scheduledAt": "2026-12-24T06:00:00.000Z",
+    "timezone": "Europe/Berlin",
+    "status": "published",
+    "text": "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas.",
+    "assets": [
+      "render-square-01.png"
+    ],
+    "altTexts": [
+      "HERR, du bist unser Gott, gegen dich vermag kein Mensch etwas."
+    ],
+    "id": "2ebe5e99-e0e3-43e7-b409-5ddfa6d45cfe",
+    "attemptCount": 1,
+    "remoteId": "at://did:plc:pwnmsdi7orbjc5cq7fft52vn/app.bsky.feed.post/3n5ffs7ofoi2l",
+    "remoteUrl": "https://bsky.app/profile/did%3Aplc%3Apwnmsdi7orbjc5cq7fft52vn/post/3n5ffs7ofoi2l",
+    "lastError": null,
+    "createdAt": "2026-08-14T14:49:14.581Z",
+    "updatedAt": "2026-12-24T06:01:31.396Z",
+    "responseMetadata": {
+      "status": 200,
+      "mediaCount": 1
+    },
+    "retryHistory": []
   }
 ]
