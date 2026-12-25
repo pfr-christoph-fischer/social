@@ -1,0 +1,77 @@
+{
+  "id": "post-0365",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "post-0365",
+    "date": "2026-12-31",
+    "rubric": "Abendgebet",
+    "liturgical_source": "https://kirchenjahr.pfarr.tools/api/jahr/2026"
+  },
+  "editorial_core": {
+    "title": "Was ich zurücklasse. Was ich Gott anvertraue.",
+    "main_message": "Dank, Lasten, Unvollendetes und die Zukunft Gott anvertrauen. Ps 31,16a als liturgischer Bezug.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "klar",
+      "ruhig",
+      "zugänglich"
+    ],
+    "source_notes": [
+      "Goal: Den Jahreswechsel betend begehen, ohne Bilanz oder Selbstoptimierung zu verlangen.",
+      "Column: Spiritualität",
+      "Production mode: vorproduzierbar; aktuelle Bezüge prüfen",
+      "Structure: Zur Ruhe kommen | Dank und Belastendes | Unvollendetes loslassen | Bitte für das kommende Jahr",
+      "AI support notes: Gebetsentwurf | Plattformvarianten | Alt-Text",
+      "Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2026 (2026-12-31, $.Tage['2026-12-31'])"
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "",
+      "headline": ""
+    },
+    "instagram": {
+      "caption": "",
+      "carousel": []
+    },
+    "mastodon": {
+      "text": ""
+    },
+    "bluesky": {
+      "text": ""
+    },
+    "story": {
+      "slides": []
+    },
+    "reel": {
+      "hook": "",
+      "script": "",
+      "shots": [],
+      "duration_seconds": 0
+    }
+  },
+  "visual": {
+    "concept": "",
+    "flux_prompt": "",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": ""
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval"
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "",
+    "generated_at": "",
+    "prompt_version": "1.0",
+    "assets": []
+  }
+}

@@ -10,7 +10,7 @@
     },
     "umfang": {
       "wochen": 52,
-      "beitraege": 521
+      "beitraege": 523
     },
     "zeitzone": "Europe/Brussels",
     "sprache": "de-DE",
@@ -20163,7 +20163,7 @@
         "von": "2026-12-28",
         "bis": "2027-01-03"
       },
-      "monatsschwerpunkt": "Warten auf das Licht",
+      "monatsschwerpunkt": "Gott macht Neues möglich",
       "monatslied_vorschlag": "EG 16 – Die Nacht ist vorgedrungen",
       "liturgischer_bezug_montag_bis_samstag": {
         "sonntag": "2026-12-27",
@@ -20205,7 +20205,7 @@
           "Titel"
         ]
       },
-      "redaktioneller_fokus": "Warten auf das Licht; hinführend zu 2. Sonntag nach dem Christfest",
+      "redaktioneller_fokus": "Gott macht Neues möglich; Weihnachten, Jahreswechsel und Jahreslosung 2027; hinführend zum 2. Sonntag nach dem Christfest",
       "beitraege": [
         {
           "id": "post-0141",
@@ -20255,10 +20255,10 @@
             "hashtags": [],
             "veroeffentlichungszeit": "",
             "asset_pfade": [],
-            "notizen": ""
+            "notizen": "1. Sonntag nach dem Christfest: Joh 1,14b; Lk 2,(22–24.)25–38.(39–40). Württemberg, Reihe III: https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf"
           },
-          "thema": "Wochenspruch praktisch: 1. Sonntag nach dem Christfest",
-          "konkrete_idee": "Eine Sorge in einen kurzen Gebetssatz verwandeln.",
+          "thema": "Weihnachten ist noch nicht vorbei.",
+          "konkrete_idee": "Joh 1,14b in den Alltag nach dem Fest übersetzen: Gottes Menschwerdung ist nicht auf die Feiertage begrenzt. Simeon und Hanna (Lk 2) als Bild für erfüllte Hoffnung.",
           "liturgische_quelle": {
             "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2026",
             "json_pfad": "$.Tage['2026-12-27']",
@@ -20313,7 +20313,7 @@
             "hashtags": [],
             "veroeffentlichungszeit": "",
             "asset_pfade": [],
-            "notizen": ""
+            "notizen": "Persönlichen Bezug ergänzen: Was bleibt, wenn vieles zu Ende geht? Songtext nicht reproduzieren; Link und eigener Impuls."
           },
           "thema": "Jon Guerra – Love Goes On",
           "konkrete_idee": "Kurzes, am Originaltext geprüftes Liedfragment als Meditation wählen. Persönlich erzählen, was mich daran berührt; Schwerpunkt: Zwischen den Jahren: Was bleibt, wenn ein Jahr vergeht? Liebe geht weiter. Spotify: https://open.spotify.com/track/27YxiPFbrnaDP8uwL7G5yu",
@@ -20375,97 +20375,38 @@
             "asset_pfade": [],
             "notizen": ""
           },
-          "thema": "Zwischen den Jahren: Zeit, die nicht gefüllt werden muss",
-          "konkrete_idee": "Serie: Zwischen den Jahren: Zeit, die nicht gefüllt werden muss"
+          "thema": "Du musst dieses Jahr nichts mehr schaffen.",
+          "konkrete_idee": "Zwischen den Jahren: Zeit darf ungefüllt bleiben. Würde und Gottes Zuwendung sind nicht an Leistung gebunden."
         },
         {
           "id": "post-0144",
           "datum": "2026-12-31",
           "wochentag": "Donnerstag",
-          "rubrik": "Reli fragt",
-          "saeule": "Schule und religiöse Bildung",
-          "ziel": "Eine Frage, Beobachtung oder Lernerfahrung aus dem Religionsunterricht aufnehmen, ohne Schüler:innen erkennbar zu machen.",
-          "vorproduktion": "Rahmen vorproduzierbar; konkreten Anlass aktuell ergänzen",
+          "rubrik": "Jahresrückblick",
+          "saeule": "Bibel und Alltag",
+          "ziel": "Die Jahreslosung 2026 ehrlich rückblickend auslegen und Hoffnung über den Kalenderwechsel hinaus sichtbar machen.",
+          "vorproduktion": "vorproduzierbar; aktuelle Bezüge vor Veröffentlichung prüfen",
           "plattformen_und_formate": {
             "facebook": [
-              "Text + neutrales Symbolbild"
+              "Bild + Text"
             ],
             "instagram": [
-              "Story-Frage",
-              "Karussell",
-              "gelegentlich Reel"
+              "Bild-Post",
+              "Karussell"
             ],
             "mastodon": [
-              "Frage + kurzer Gedanke"
+              "Text + Bild"
             ]
           },
           "struktur": [
-            "anonymisierte Frage",
-            "warum sie mich beschäftigt",
-            "eine offene Antwort",
-            "Rückfrage an die Community"
+            "Jahreslosung 2026",
+            "ehrlicher Rückblick",
+            "Gottes Verheißung bleibt offen",
+            "Ausblick"
           ],
           "ki_hilfe": [
-            "Anonymisierung prüfen",
-            "altersgerechte Erklärung",
-            "Antwortvarianten",
-            "Symbolbild-Prompt"
-          ],
-          "status": "Idee",
-          "veroeffentlichungszeit": "09:00",
-          "redaktionsfelder": {
-            "arbeitstitel": "",
-            "facebook_text": "",
-            "instagram_caption": "",
-            "mastodon_text": "",
-            "bluesky_text": "",
-            "story_ablauf": [],
-            "reel_skript": "",
-            "bildidee": "",
-            "ki_bildprompt": "",
-            "alt_text": "",
-            "hashtags": [],
-            "veroeffentlichungszeit": "",
-            "asset_pfade": [],
-            "notizen": ""
-          },
-          "thema": "Eine Methode oder ein Unterrichtsprodukt zeigen – ohne personenbezogene Daten",
-          "konkrete_idee": "Mit einer echten, aber vollständig anonymisierten Frage beginnen.",
-          "aktuelle_eingaben": [
-            "anonymisierte Unterrichtsbeobachtung",
-            "Klassenstufe nur nennen, wenn unproblematisch"
-          ]
-        },
-        {
-          "id": "post-0145",
-          "datum": "2027-01-01",
-          "wochentag": "Freitag",
-          "rubrik": "Gebet oder Lied",
-          "saeule": "Spiritualität",
-          "ziel": "Die Woche geistlich sammeln und auf das Wochenende hin öffnen.",
-          "vorproduktion": "vollständig vorproduzierbar",
-          "plattformen_und_formate": {
-            "facebook": [
-              "Bild + Gebet bzw. Liedgedanke"
-            ],
-            "instagram": [
-              "ruhiges Reel",
-              "Story",
-              "Bild-Post"
-            ],
-            "mastodon": [
-              "kurzer Text + Bild"
-            ]
-          },
-          "struktur": [
-            "ein konkretes Lebensthema",
-            "knappe geistliche Sprache",
-            "kein Erklärton"
-          ],
-          "ki_hilfe": [
-            "Gebetsentwurf",
-            "sprachliche Verdichtung",
-            "Reel-Sprechtext",
+            "Impuls in einfacher Sprache",
+            "Plattformvarianten",
             "Alt-Text"
           ],
           "status": "Idee",
@@ -20484,21 +20425,190 @@
             "hashtags": [],
             "veroeffentlichungszeit": "",
             "asset_pfade": [],
-            "notizen": ""
+            "notizen": "Jahreslosung 2026: Offb 21,5 (https://www.oeab.de/monatssprueche/2026); Altjahrsabend: Ps 31,16a; 2 Mose 13,20–22 (https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf)."
           },
-          "thema": "Kurzes Wochengebet zum Schwerpunkt „Warten auf das Licht“",
-          "konkrete_idee": "5–8 kurze Zeilen; konkrete Lebenswelt; am Ende eine tragende Bitte.",
+          "thema": "Und? Ist alles neu geworden?",
+          "konkrete_idee": "Offb 21,5: Vieles blieb beim Alten, manches verschlechterte sich. Gottes Verheißung ist mit dem Kalenderjahr nicht erledigt.",
           "liturgische_quelle": {
             "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2026",
-            "json_pfad": "$.Tage['2026-12-27']",
-            "datum": "2026-12-27",
-            "hinweis": "Bei mehreren Einträgen am selben Datum ist die örtlich tatsächlich gefeierte Ordnung redaktionell auszuwählen."
+            "json_pfad": "$.Tage['2026-12-31']",
+            "datum": "2026-12-31",
+            "hinweis": "Bei mehreren Einträgen die vor Ort gefeierte Ordnung auswählen."
+          }
+        },
+        {
+          "id": "post-0365",
+          "datum": "2026-12-31",
+          "wochentag": "Donnerstag",
+          "rubrik": "Abendgebet",
+          "saeule": "Spiritualität",
+          "ziel": "Den Jahreswechsel betend begehen, ohne Bilanz oder Selbstoptimierung zu verlangen.",
+          "vorproduktion": "vorproduzierbar; aktuelle Bezüge prüfen",
+          "plattformen_und_formate": {
+            "facebook": [
+              "Bild + Gebet"
+            ],
+            "instagram": [
+              "Bild-Post",
+              "Story"
+            ],
+            "mastodon": [
+              "kurzes Gebet + Bild"
+            ]
           },
-          "sonderformat": {
-            "typ": "Monatsauftakt",
-            "monatsthema": "Anfangen unter Gottes Segen",
-            "monatslied": "EG 65 – Von guten Mächten",
-            "hinweis": "Monatsspruch ergänzen, sobald eine autorisierte Quelle bzw. eigener Datensatz festgelegt ist."
+          "struktur": [
+            "Zur Ruhe kommen",
+            "Dank und Belastendes",
+            "Unvollendetes loslassen",
+            "Bitte für das kommende Jahr"
+          ],
+          "ki_hilfe": [
+            "Gebetsentwurf",
+            "Plattformvarianten",
+            "Alt-Text"
+          ],
+          "status": "Idee",
+          "veroeffentlichungszeit": "18:00",
+          "redaktionsfelder": {
+            "arbeitstitel": "",
+            "facebook_text": "",
+            "instagram_caption": "",
+            "mastodon_text": "",
+            "bluesky_text": "",
+            "story_ablauf": [],
+            "reel_skript": "",
+            "bildidee": "",
+            "ki_bildprompt": "",
+            "alt_text": "",
+            "hashtags": [],
+            "veroeffentlichungszeit": "",
+            "asset_pfade": [],
+            "notizen": "Altjahrsabend: Ps 31,16a; 2 Mose 13,20–22 (https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf)."
+          },
+          "thema": "Was ich zurücklasse. Was ich Gott anvertraue.",
+          "konkrete_idee": "Dank, Lasten, Unvollendetes und die Zukunft Gott anvertrauen. Ps 31,16a als liturgischer Bezug.",
+          "liturgische_quelle": {
+            "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2026",
+            "json_pfad": "$.Tage['2026-12-31']",
+            "datum": "2026-12-31",
+            "hinweis": "Bei mehreren Einträgen die vor Ort gefeierte Ordnung auswählen."
+          }
+        },
+        {
+          "id": "post-0145",
+          "datum": "2027-01-01",
+          "wochentag": "Freitag",
+          "rubrik": "Jahreslosung 2027",
+          "saeule": "Bibel und Spiritualität",
+          "ziel": "Gottes Zusage für das neue Jahr als Ermutigung ohne Erfolgsversprechen vermitteln.",
+          "vorproduktion": "vollständig vorproduzierbar",
+          "plattformen_und_formate": {
+            "facebook": [
+              "Bild/Karussell + Text"
+            ],
+            "instagram": [
+              "Karussell mit 5 Karten",
+              "Story"
+            ],
+            "mastodon": [
+              "Text + Bild"
+            ]
+          },
+          "struktur": [
+            "Unsicherheit angesichts der Zukunft",
+            "Angst ernst nehmen",
+            "kein Versprechen eines sorgenfreien Jahres",
+            "Gottes Gegenwart",
+            "Jahreslosung Jes 41,10"
+          ],
+          "ki_hilfe": [
+            "Karussellkonzept",
+            "Plattformvarianten",
+            "Alt-Text"
+          ],
+          "status": "Idee",
+          "veroeffentlichungszeit": "09:00",
+          "redaktionsfelder": {
+            "arbeitstitel": "",
+            "facebook_text": "",
+            "instagram_caption": "",
+            "mastodon_text": "",
+            "bluesky_text": "",
+            "story_ablauf": [],
+            "reel_skript": "",
+            "bildidee": "",
+            "ki_bildprompt": "",
+            "alt_text": "",
+            "hashtags": [],
+            "veroeffentlichungszeit": "",
+            "asset_pfade": [],
+            "notizen": "Jahreslosung 2027, Jes 41,10 (Einheitsübersetzung): https://www.oeab.de/monatssprueche/2026/2027; Neujahr: Hebr 13,8; Phil 4,10–13.(14–20) (https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf)."
+          },
+          "thema": "Du musst nicht wissen, was kommt.",
+          "konkrete_idee": "Jes 41,10 im Zusammenhang von Gottes Zusage an Israel aufgreifen: keine Garantie eines einfachen Jahres, sondern Zusage von Gottes Gegenwart. Fünf Karten planen.",
+          "liturgische_quelle": {
+            "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2027",
+            "json_pfad": "$.Tage['2027-01-01']",
+            "datum": "2027-01-01",
+            "hinweis": "Bei mehreren Einträgen die vor Ort gefeierte Ordnung auswählen."
+          }
+        },
+        {
+          "id": "post-0366",
+          "datum": "2027-01-01",
+          "wochentag": "Freitag",
+          "rubrik": "Monatsspruch",
+          "saeule": "Bibel und Spiritualität",
+          "ziel": "Den Monat Januar mit dem biblischen Lichtmotiv eröffnen.",
+          "vorproduktion": "für Monate im Voraus vollständig vorproduzierbar",
+          "plattformen_und_formate": {
+            "facebook": [
+              "Bild + 100–220 Wörter"
+            ],
+            "instagram": [
+              "Bild-Post",
+              "Story",
+              "ruhiges Reel"
+            ],
+            "mastodon": [
+              "Vers + kurzer Impuls + Bild"
+            ]
+          },
+          "struktur": [
+            "Monatsspruch",
+            "Lichtmotiv",
+            "kurzer meditativer Impuls"
+          ],
+          "ki_hilfe": [
+            "Meditationsimpuls",
+            "Plattformvarianten",
+            "Alt-Text"
+          ],
+          "status": "Idee",
+          "veroeffentlichungszeit": "18:00",
+          "redaktionsfelder": {
+            "arbeitstitel": "",
+            "facebook_text": "",
+            "instagram_caption": "",
+            "mastodon_text": "",
+            "bluesky_text": "",
+            "story_ablauf": [],
+            "reel_skript": "",
+            "bildidee": "",
+            "ki_bildprompt": "",
+            "alt_text": "",
+            "hashtags": [],
+            "veroeffentlichungszeit": "",
+            "asset_pfade": [],
+            "notizen": "Monatsspruch Januar 2027, Gen 1,3 (Lutherbibel): https://www.oeab.de/monatssprueche/2026/2027."
+          },
+          "thema": "Gott sprach: Es werde Licht!",
+          "konkrete_idee": "Gen 1,3: Licht und Gottes schöpferisches Wort am Jahresanfang, ohne schnelle Vertröstung.",
+          "liturgische_quelle": {
+            "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2027",
+            "json_pfad": "$.Tage['2027-01-01']",
+            "datum": "2027-01-01",
+            "hinweis": "Bei mehreren Einträgen die vor Ort gefeierte Ordnung auswählen."
           }
         },
         {
@@ -20548,10 +20658,10 @@
             "hashtags": [],
             "veroeffentlichungszeit": "",
             "asset_pfade": [],
-            "notizen": ""
+            "notizen": "2. Sonntag nach dem Christfest: Lk 2,41–52, Wochenspruch Joh 1,14b. Württemberg, Reihe III: https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf. Kein konkreter Predigtinhalt oder lokaler Gottesdienst voraussetzen."
           },
-          "thema": "Predigt-Preview auf 2. Sonntag nach dem Christfest",
-          "konkrete_idee": "Erst nach Fertigstellung der Predigt: eine Spannung, eine Frage und eine Einladung.",
+          "thema": "Was Gott uns für dieses Jahr verspricht",
+          "konkrete_idee": "Lk 2,41–52: Der zwölfjährige Jesus im Tempel, Menschenkind und Gottessohn. Nach Fertigstellung der tatsächlichen Predigt den Aufhänger konkretisieren; Ort und Zeit prüfen.",
           "liturgische_quelle": {
             "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2027",
             "json_pfad": "$.Tage['2027-01-03']",
@@ -20614,10 +20724,10 @@
             "hashtags": [],
             "veroeffentlichungszeit": "",
             "asset_pfade": [],
-            "notizen": ""
+            "notizen": "Wochenspruch Joh 1,14b; Predigttext Lk 2,41–52 (https://www.service.elk-wue.de/media/user_upload/Liturgischer_Kalender_2027.pdf); Monatsspruch Gen 1,3 (https://www.oeab.de/monatssprueche/2026/2027)."
           },
-          "thema": "Neuer Wochenspruch: 2. Sonntag nach dem Christfest",
-          "konkrete_idee": "Ruhiges Motiv, wenig Text im Bild, meditativer Begleittext.",
+          "thema": "Das Licht bleibt.",
+          "konkrete_idee": "Joh 1,14b gilt auch am 2. Sonntag nach dem Christfest. Verbindung zum Monatsspruch Gen 1,3: Das Licht von Weihnachten reicht in das neue Jahr.",
           "liturgische_quelle": {
             "jahr_endpoint": "https://kirchenjahr.pfarr.tools/api/jahr/2027",
             "json_pfad": "$.Tage['2027-01-03']",

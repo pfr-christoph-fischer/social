@@ -1,0 +1,77 @@
+{
+  "id": "post-0145",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "post-0145",
+    "date": "2027-01-01",
+    "rubric": "Jahreslosung 2027",
+    "liturgical_source": "https://kirchenjahr.pfarr.tools/api/jahr/2027"
+  },
+  "editorial_core": {
+    "title": "Du musst nicht wissen, was kommt.",
+    "main_message": "Jes 41,10 im Zusammenhang von Gottes Zusage an Israel aufgreifen: keine Garantie eines einfachen Jahres, sondern Zusage von Gottes Gegenwart. Fünf Karten planen.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "klar",
+      "ruhig",
+      "zugänglich"
+    ],
+    "source_notes": [
+      "Goal: Gottes Zusage für das neue Jahr als Ermutigung ohne Erfolgsversprechen vermitteln.",
+      "Column: Bibel und Spiritualität",
+      "Production mode: vollständig vorproduzierbar",
+      "Structure: Unsicherheit angesichts der Zukunft | Angst ernst nehmen | kein Versprechen eines sorgenfreien Jahres | Gottes Gegenwart | Jahreslosung Jes 41,10",
+      "AI support notes: Karussellkonzept | Plattformvarianten | Alt-Text",
+      "Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2027 (2027-01-01, $.Tage['2027-01-01'])"
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "",
+      "headline": ""
+    },
+    "instagram": {
+      "caption": "",
+      "carousel": []
+    },
+    "mastodon": {
+      "text": ""
+    },
+    "bluesky": {
+      "text": ""
+    },
+    "story": {
+      "slides": []
+    },
+    "reel": {
+      "hook": "",
+      "script": "",
+      "shots": [],
+      "duration_seconds": 0
+    }
+  },
+  "visual": {
+    "concept": "",
+    "flux_prompt": "",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": ""
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval"
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "",
+    "generated_at": "",
+    "prompt_version": "1.0",
+    "assets": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "post-0366",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "post-0366",
+    "date": "2027-01-01",
+    "rubric": "Monatsspruch",
+    "liturgical_source": "https://kirchenjahr.pfarr.tools/api/jahr/2027"
+  },
+  "editorial_core": {
+    "title": "Gott sprach: Es werde Licht!",
+    "main_message": "Gen 1,3: Licht und Gottes schöpferisches Wort am Jahresanfang, ohne schnelle Vertröstung.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "klar",
+      "ruhig",
+      "zugänglich"
+    ],
+    "source_notes": [
+      "Goal: Den Monat Januar mit dem biblischen Lichtmotiv eröffnen.",
+      "Column: Bibel und Spiritualität",
+      "Production mode: für Monate im Voraus vollständig vorproduzierbar",
+      "Structure: Monatsspruch | Lichtmotiv | kurzer meditativer Impuls",
+      "AI support notes: Meditationsimpuls | Plattformvarianten | Alt-Text",
+      "Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2027 (2027-01-01, $.Tage['2027-01-01'])"
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "",
+      "headline": ""
+    },
+    "instagram": {
+      "caption": "",
+      "carousel": []
+    },
+    "mastodon": {
+      "text": ""
+    },
+    "bluesky": {
+      "text": ""
+    },
+    "story": {
+      "slides": []
+    },
+    "reel": {
+      "hook": "",
+      "script": "",
+      "shots": [],
+      "duration_seconds": 0
+    }
+  },
+  "visual": {
+    "concept": "",
+    "flux_prompt": "",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": ""
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval"
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "",
+    "generated_at": "",
+    "prompt_version": "1.0",
+    "assets": []
+  }
+}

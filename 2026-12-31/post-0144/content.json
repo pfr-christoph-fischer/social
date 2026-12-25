@@ -1,0 +1,77 @@
+{
+  "id": "post-0144",
+  "status": "in Arbeit",
+  "needs_input": false,
+  "source": {
+    "calendar_post_id": "post-0144",
+    "date": "2026-12-31",
+    "rubric": "Jahresrückblick",
+    "liturgical_source": "https://kirchenjahr.pfarr.tools/api/jahr/2026"
+  },
+  "editorial_core": {
+    "title": "Und? Ist alles neu geworden?",
+    "main_message": "Offb 21,5: Vieles blieb beim Alten, manches verschlechterte sich. Gottes Verheißung ist mit dem Kalenderjahr nicht erledigt.",
+    "audience": "breite Öffentlichkeit",
+    "tone": [
+      "klar",
+      "ruhig",
+      "zugänglich"
+    ],
+    "source_notes": [
+      "Goal: Die Jahreslosung 2026 ehrlich rückblickend auslegen und Hoffnung über den Kalenderwechsel hinaus sichtbar machen.",
+      "Column: Bibel und Alltag",
+      "Production mode: vorproduzierbar; aktuelle Bezüge vor Veröffentlichung prüfen",
+      "Structure: Jahreslosung 2026 | ehrlicher Rückblick | Gottes Verheißung bleibt offen | Ausblick",
+      "AI support notes: Impuls in einfacher Sprache | Plattformvarianten | Alt-Text",
+      "Liturgical source: https://kirchenjahr.pfarr.tools/api/jahr/2026 (2026-12-31, $.Tage['2026-12-31'])"
+    ]
+  },
+  "platforms": {
+    "facebook": {
+      "text": "",
+      "headline": ""
+    },
+    "instagram": {
+      "caption": "",
+      "carousel": []
+    },
+    "mastodon": {
+      "text": ""
+    },
+    "bluesky": {
+      "text": ""
+    },
+    "story": {
+      "slides": []
+    },
+    "reel": {
+      "hook": "",
+      "script": "",
+      "shots": [],
+      "duration_seconds": 0
+    }
+  },
+  "visual": {
+    "concept": "",
+    "flux_prompt": "",
+    "negative_prompt": "text, letters, logo, watermark",
+    "formats": [
+      "4:5",
+      "9:16",
+      "1.91:1"
+    ],
+    "alt_text": ""
+  },
+  "qa": {
+    "warnings": [
+      "Alt text must be completed before approval"
+    ],
+    "approved": false
+  },
+  "metadata": {
+    "model": "",
+    "generated_at": "",
+    "prompt_version": "1.0",
+    "assets": []
+  }
+}
